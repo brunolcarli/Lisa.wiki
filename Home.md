@@ -1,0 +1,65 @@
+<!-- ############################################################################# -->
+<!--                                  Capa                                         -->
+<!-- ############################################################################# -->
+
+<table align="center"><tr><td align="center" width="9999">
+<img src="https://media.giphy.com/media/NE2WlqYloOOZy/giphy.gif" align="center" width="250" alt="Project icon">
+
+
+# LISA - Lexical Interpreter for Sentiment Analysis
+
+*Guides and docs*
+
+</td></tr>
+
+</table>
+
+<!-- ############################################################################# -->
+<!--                                  Index                                        -->
+<!-- ############################################################################# -->
+
+# Índice
+
+- **Projeto e Sistema**:
+    + [Descrição e fundamentação do projeto]() `TO-DO`
+    + [Objetivos]() `TO-DO`
+    + [Metodologia]() `TO-DO`
+    + [Arquitetura do serviço]() `TO-DO`
+    + [Modelos de dados]() `TO-DO`
+    + [Tecnologias]() `TO-DO`
+- **Requisitos**:
+    + [Funcionais]() `TO-DO`
+    + [Não Funcionais]() `TO-DO`
+- **Requisições e endpoints de acesso**:
+    + [Descrição]() `TO-DO`
+    + [Queries]() `TO-DO`
+    + [Mutations]() `TO-DO`
+- **Tutoriais**:
+    + [Noob Guide]() `TO-DO`
+- [Referências]()`TO-DO`
+
+
+
+<!-- ############################################################################# -->
+<!--                                  Histórico                                    -->
+<!-- ############################################################################# -->
+
+# Histórico de revisões
+
+| Data | Versão | Descrição | Autor |
+|------------|--------|------------------------------------------------------------------------------------------------|----------------|
+| 09/10/2019 | 0.0 | <ul><li>Cria  Estrutura da Wiki;</li></ul> | Bruno L. Carli |
+
+<!-- ############################################################################# -->
+<!--                                  Rodapé                                       -->
+<!-- ############################################################################# -->
+
+<table align="center"><tr><td align="center" width="9999">
+<img src="https://media.giphy.com/media/N30XsNhuKht4Y/giphy.gif" align="center" width="450" alt="Project icon">
+
+
+*LISA Project by:* Bruno Luvizotto Carli - *Software Engineer*
+
+</td></tr>
+
+</table>
