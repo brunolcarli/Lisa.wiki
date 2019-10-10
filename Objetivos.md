@@ -11,8 +11,11 @@
 
 ### Guia rápido
 
+- [Home](https://github.com/brunolcarli/Lisa/wiki)
 - [Objetivos Gerais](#objetivos-gerais)
 - [Objetivos Específicos](#objetivos-específicos)
+- [Referências](https://github.com/brunolcarli/Lisa/wiki/Refer%C3%AAncias)
+
 
 ## Objetivos Gerais
 
