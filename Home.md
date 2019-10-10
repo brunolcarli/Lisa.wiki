@@ -49,7 +49,7 @@
 | Data | Versão | Descrição | Autor |
 |------------|--------|------------------------------------------------------------------------------------------------|----------------|
 | 09/10/2019 | 0.0 | <ul><li>Cria  Estrutura da Wiki;</li><li>Adiciona objetivos básicos;</li></ul> | Bruno L. Carli |
-| 10/10/2019 | 0.1 | <ul><li>Adiciona fundamentação teórica;</li><li>Adiciona Metodologia;</li></ul> | Bruno L. Carli |
+| 10/10/2019 | 0.1 | <ul><li>Adiciona fundamentação teórica;</li><li>Adiciona Metodologia;</li><li>Adiciona Tecnologias;</li></ul> | Bruno L. Carli |
 
 <!-- ############################################################################# -->
 <!--                                  Rodapé                                       -->
