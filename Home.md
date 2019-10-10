@@ -26,7 +26,7 @@
     + [Metodologia](https://github.com/brunolcarli/Lisa/wiki/Metodologia)
     + [Arquitetura do serviço]() `TO-DO`
     + [Modelos de dados]() `TO-DO`
-    + [Tecnologias]() `TO-DO`
+    + [Tecnologias](https://github.com/brunolcarli/Lisa/wiki/Tecnologias)
 - **Requisitos**:
     + [Funcionais]() `TO-DO`
     + [Não Funcionais]() `TO-DO`
