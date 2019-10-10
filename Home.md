@@ -36,7 +36,7 @@
     + [Mutations]() `TO-DO`
 - **Tutoriais**:
     + [Noob Guide]() `TO-DO`
-- [Referências]()`TO-DO`
+- [Referências](https://github.com/brunolcarli/Lisa/wiki/Refer%C3%AAncias)
 
 
 
