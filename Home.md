@@ -21,9 +21,9 @@
 # Índice
 
 - **Projeto e Sistema**:
-    + [Descrição e fundamentação do projeto]() `TO-DO`
+    + [Descrição e fundamentação do projeto](https://github.com/brunolcarli/Lisa/wiki/Descri%C3%A7%C3%A3o-do-Projeto)
     + [Objetivos](https://github.com/brunolcarli/Lisa/wiki/Objetivos)
-    + [Metodologia]() `TO-DO`
+    + [Metodologia](https://github.com/brunolcarli/Lisa/wiki/Metodologia)
     + [Arquitetura do serviço]() `TO-DO`
     + [Modelos de dados]() `TO-DO`
     + [Tecnologias]() `TO-DO`
@@ -49,6 +49,7 @@
 | Data | Versão | Descrição | Autor |
 |------------|--------|------------------------------------------------------------------------------------------------|----------------|
 | 09/10/2019 | 0.0 | <ul><li>Cria  Estrutura da Wiki;</li><li>Adiciona objetivos básicos;</li></ul> | Bruno L. Carli |
+| 10/10/2019 | 0.1 | <ul><li>Adiciona fundamentação teórica;</li><li>Adiciona Metodologia;</li></ul> | Bruno L. Carli |
 
 <!-- ############################################################################# -->
 <!--                                  Rodapé                                       -->
