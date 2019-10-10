@@ -12,7 +12,7 @@
 ### Guia rápido
 
 - [Objetivos Gerais](#objetivos-gerais)
-- [Objetivos Específicos](#objetivos-especificos)
+- [Objetivos Específicos](#objetivos-específicos)
 
 ## Objetivos Gerais
 
