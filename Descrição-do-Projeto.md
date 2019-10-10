@@ -21,6 +21,8 @@
     - [A Análise de Sentimento](#A-Análise-de-Sentimento)
         + [Análise Afetiva](#Análise-Afetiva)
         + [Análise de Sentimentos](#Análise-de-Sentimentos)
+* [Referências](https://github.com/brunolcarli/Lisa/wiki/Refer%C3%AAncias)
+
 
 <hr />
 
