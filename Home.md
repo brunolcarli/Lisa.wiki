@@ -22,7 +22,7 @@
 
 - **Projeto e Sistema**:
     + [Descrição e fundamentação do projeto]() `TO-DO`
-    + [Objetivos]() `TO-DO`
+    + [Objetivos](https://github.com/brunolcarli/Lisa/wiki/Objetivos)
     + [Metodologia]() `TO-DO`
     + [Arquitetura do serviço]() `TO-DO`
     + [Modelos de dados]() `TO-DO`
@@ -48,7 +48,7 @@
 
 | Data | Versão | Descrição | Autor |
 |------------|--------|------------------------------------------------------------------------------------------------|----------------|
-| 09/10/2019 | 0.0 | <ul><li>Cria  Estrutura da Wiki;</li></ul> | Bruno L. Carli |
+| 09/10/2019 | 0.0 | <ul><li>Cria  Estrutura da Wiki;</li><li>Adiciona objetivos básicos;</li></ul> | Bruno L. Carli |
 
 <!-- ############################################################################# -->
 <!--                                  Rodapé                                       -->
@@ -58,7 +58,7 @@
 <img src="https://media.giphy.com/media/N30XsNhuKht4Y/giphy.gif" align="center" width="450" alt="Project icon">
 
 
-*LISA Project by:* Bruno Luvizotto Carli - *Software Engineer*
+*2019 - LISA Project by:* Bruno Luvizotto Carli - *Software Engineer*
 
 </td></tr>
 
