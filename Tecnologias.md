@@ -1,4 +1,4 @@
-Esta seção descreve as tecnologias, ferramentas e recursos necessários para a implementação do serviço de status.
+Esta seção descreve as tecnologias, ferramentas e recursos necessários para a implementação da plataforma.
 
 
 # Linguagem de programação
