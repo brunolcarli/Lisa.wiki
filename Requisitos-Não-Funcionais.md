@@ -29,7 +29,7 @@ A implementação deste requerimento resulta na disponibilidade de comunicação
 | Sumário | O caso de uso é responsável por definir o servidor base do serviço e sua interface de acesso. |
 | Pré-condições | <ul><li> Não há. </li> </ul> |
 | Atores |  |
-| Descrição | <ul><li>Serviço é inicializado;</li> <li>Serviço recebe requisição graphQL;</li> <li>Serviço responde de acordo com a solicitação recebida. </li></ul> |
+| Descrição | <ul><li>Serviço é inicializado;</li> <li>Serviço recebe requisição graphQL;</li> <li>Serviço processa requisição;</li> <li>Serviço responde de acordo com a solicitação recebida. </li></ul> |
 | Alternativas |  |
 | Exceções: | <ul><li>Serviço recebe requisição inválida.</li><ul> |
 
