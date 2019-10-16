@@ -12,6 +12,15 @@ A primeira especificação a ser definida é de que o serviço deve disponibiliz
 
 Este requisito especifica a necessidade da implementação de uma estrutura básica Django disponibilizando uma interface de acesso GraphQL.
 
+A implementação deste requerimento resulta na disponibilidade de comunicação da API através de *queries* e *mutations*:
+
+- **Query**:
+    + Requisições de consulta que não envolvem operação de escrita por parte do *backend*. Uma entrada é recebida, processada e retornada.
+
+- **Mutation**:
+    + Requisições que envolvem a alteração de dados permanentes registrados em disco, realizando operações de escrita como criação, atualização e remoção de dados.
+
+
 #### Especificação
 
 | NF001 | Disponibilizar serviço GraphQL |
@@ -26,5 +35,6 @@ Este requisito especifica a necessidade da implementação de uma estrutura bás
 
 #### Diagrama de caso de uso
 
+![](https://uploaddeimagens.com.br/images/002/423/298/full/NF001uc.png?1571188233)
 
 <hr /> 
