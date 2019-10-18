@@ -24,6 +24,8 @@ A API deve receber uma requisição contendo como input uma entada de texto (**s
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
 
-->  Incluir imagens de diagramas modelados para este requisito
+## Diagrama de caso de uso
+
+![](https://uploaddeimagens.com.br/images/002/432/507/full/RF001_uc.png?1571433031)
 
 
