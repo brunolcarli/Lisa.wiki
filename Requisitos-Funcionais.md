@@ -1,25 +1,27 @@
 Nesta seção descreve-se os requisitos funcionais do serviço, definindo as funcionalidades que poderão ser realizadas por atores externos, como outros sistemas, usuários, administradores, etc.
 
-## [RF001] Nome do requisito
+## [RF001] Disponibilizar requisição de processamento para Sentence Segmentation
+
+A segmentação de sentenças, é descrita pelo autor Op. cit. como o ato de fragmentar o texto separando-o em sentenças, Walker et al. (2001) comentam que esta parte do processamento é uma das primeiras etapas importantes para qualquer sistema de PLN.
 
 [![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
 
 
 #### Descrição
 
-descrever o requisito
+A API deve receber uma requisição contendo como input uma entada de texto (**string**) e fragmentar o texto em sentenças separadas, devolvendo uma lista de sentenças como resposta.
 
 #### Especificação
 
-| RF001 | Nome do requisito |
+| RF001 | Disponibilizar requisição de processamento para Sentence Segmentation |
 |---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Referência | [palavras] [chave] [RF001] |
-| Sumário | O caso de uso é responsável por fazer isso e aquilo |
-| Pré-condições | <ul><li> primeiro isso </li> <li> também isso. </li></ul> |
+| Referência | [sentence segmentation] [RF001] |
+| Sumário | O caso de uso é responsável pela requisição ao endpoint para o processamento de sentence segmentation|
+| Pré-condições | <ul><li>API deve estar rodando</li><li>API recebe query `sentenceSegmentation` </li></ul> |
 | Atores | Atores envolvidos |
-| Descrição | <ul><li>Primeiro acontece isso;</li> <li>Depois aquilo</li></ul>  |
-| Alternativas | <ul><li>Se não der, então da pra fazer assim...</li> <li>então assim.</li> <li>Ou assim</li></ul> |
-| Exceções: | <ul><li>Servidor do serviço está inoperante;</li> <li>Banco de dados está inoperante;</li><ul> |
+| Descrição | <ul><li> API recebe entrada de texo </li> <li> Realiza o sentence segmentation. </li><li> Devolve lista de strings para. </li></ul>  |
+| Alternativas | <ul><li>Execução através do pipeline</li></ul> |
+| Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
 
 ->  Incluir imagens de diagramas modelados para este requisito
