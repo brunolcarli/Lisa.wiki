@@ -174,6 +174,19 @@ Esta etapa apresenta uma tarefa de alta complexidade dado que muitas palavras po
 
 #### Descrição
 
+De acordo com Geitgey (2018), o objetivo desta etapa consiste em identificar e classificar os substantivos que identificam conceitos presentes no mundo real. O autor cita alguns elementos que estes sistemas comumente classificam:
+
+Nomes de pessoas;
+Nomes de empresas;
+Localizações Geográficas;
+Nomes de Produtos;
+Datas e horas;
+Quantidades monetárias;
+Nomes de eventos;
+Para Derczynski et al. (2015) esta tarefa representa uma das principais tarefas de extração de informações. Banerjee (2018) define Named Entity Recognition como:
+
+extração de entidade classifica as entidades nomeadas que estão presentes em um texto em categorias predefinidas como “indivíduos”, “empresas”, “lugares”, “organização”, “cidades”, “datas”, “terminologias de produtos” etc. riqueza de conhecimento semântico para o seu conteúdo e ajuda você a entender prontamente o assunto de qualquer texto. (BANERJEE, 2018)
+O autor Op. cit. ainda destaca alguns exemplos de caso de uso desta tarefa, como a classificação de conteúdo para algoritmos de busca eficiente e suporte ao usuário.
 
 
 #### Especificação
@@ -187,3 +200,5 @@ Esta etapa apresenta uma tarefa de alta complexidade dado que muitas palavras po
 | Descrição | <ul><li> API recebe entrada de texo </li> <li> Realiza o Named Entity Recognition. </li><li> Devolve string para o client. </li></ul>  |
 | Alternativas | <ul><li>Execução através do pipeline</li></ul> |
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
+
+![RF007](https://uploaddeimagens.com.br/images/002/437/889/full/RF007.png?1571695557)
