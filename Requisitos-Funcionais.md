@@ -156,7 +156,7 @@ Esta etapa apresenta uma tarefa de alta complexidade dado que muitas palavras po
 | RF006 | Disponibilizar requisição de processamento para Dependecy Parsing |
 |---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Referência | [Dependency Parsing] [Processing] [RF006] |
-| Sumário | O caso de uso é responsável pela requisição ao endpoint para o processamento de remoção de Stop Words |
+| Sumário | O caso de uso é responsável pela requisição ao endpoint para o processamento de Deoendency Parsing |
 | Pré-condições | <ul><li>API deve estar rodando</li><li>API recebe query `dependencyParse` </li></ul> |
 | Atores | <ul><li>Client</li><li>LISA</li></ul> |
 | Descrição | <ul><li> API recebe entrada de texo </li> <li> Realiza o dependecy parsing. </li><li> Devolve string para o client. </li></ul>  |
@@ -164,3 +164,26 @@ Esta etapa apresenta uma tarefa de alta complexidade dado que muitas palavras po
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
 ![RF006](https://uploaddeimagens.com.br/images/002/437/856/full/RF006_uc.png?1571694571)
+
+
+## [RF007] Disponibilizar requisição de processamento para Named Entity Recognition
+
+
+[![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
+
+
+#### Descrição
+
+
+
+#### Especificação
+
+| RF007 | Disponibilizar requisição de processamento para Named Entity Recognition |
+|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Referência | [Named Entity Recognition] [Processing] [RF007] |
+| Sumário | O caso de uso é responsável pela requisição ao endpoint para o processamento de remoção de Stop Words |
+| Pré-condições | <ul><li>API deve estar rodando</li><li>API recebe query `namedEntity` </li></ul> |
+| Atores | <ul><li>Client</li><li>LISA</li></ul> |
+| Descrição | <ul><li> API recebe entrada de texo </li> <li> Realiza o Named Entity Recognition. </li><li> Devolve string para o client. </li></ul>  |
+| Alternativas | <ul><li>Execução através do pipeline</li></ul> |
+| Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
