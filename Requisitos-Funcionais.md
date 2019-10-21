@@ -80,3 +80,32 @@ Esta etapa, de acordo com Geitgey (2018), também chamado de Etiquetação Morfo
 ## Diagrama de caso de uso
 
 ![RF003](https://uploaddeimagens.com.br/images/002/437/542/full/RF003_uc.png?1571688169)
+
+
+## [RF004] Disponibilizar requisição de processamento para Text Lemmatization
+
+
+[![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
+
+
+#### Descrição
+
+De acordo com o autor Op. cit. o processo de Lemmatization (Lematização) consiste em identificar a forma mais básica de cada palavra contida na sentença, esta forma básica é chamada lemma.
+
+> A lematização sintetiza, dentro de si, um reconhecimento da variação morfológica da unidade reconhecida como tal e também das suas combinatórias sintáticas. Essas combinatórias tendem a ser explicitadas no espaço do verbete destinado a exemplos, abonações e também no segmento tradicionalmente reservado às locuções em que a palavra lematizada participe, usualmente apresentadas como subverbetes de um verbete principal. (BEVILACQUA; FINATTO, 2006)
+
+O processo de Lematização facilita a classificação por similaridade de unidades básicas para compreensão do contexto. De acordo com Geitgey (2018) esta tarefa é comumente realizada através de tabelas de consultas das formas de palavras do lema baseando-se em sua classe gramatical.
+
+#### Especificação
+
+| RF004 | Disponibilizar requisição de processamento para Text Lemmatization |
+|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Referência | [Text Lemmatization] [Pre-processing] [RF004] |
+| Sumário | O caso de uso é responsável pela requisição ao endpoint para o processamento de Text lemmatization |
+| Pré-condições | <ul><li>API deve estar rodando</li><li>API recebe query `Lemmatize` </li></ul> |
+| Atores | <ul><li>Client</li><li>LISA</li></ul> |
+| Descrição | <ul><li> API recebe entrada de texo </li> <li> Realiza o Lemming do texto. </li><li> Devolve string para o client. </li></ul>  |
+| Alternativas | <ul><li>Execução através do pipeline</li></ul> |
+| Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
+
+
