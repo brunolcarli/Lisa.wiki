@@ -163,3 +163,4 @@ Esta etapa apresenta uma tarefa de alta complexidade dado que muitas palavras po
 | Alternativas | <ul><li>Execução através do pipeline</li></ul> |
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
+![RF006](https://uploaddeimagens.com.br/images/002/437/856/full/RF006_uc.png?1571694571)
