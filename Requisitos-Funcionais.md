@@ -51,3 +51,7 @@ O Word Tokenization (Tokenização de Palavras), também chamado de atomização
 | Alternativas | <ul><li>Execução através do pipeline</li></ul> |
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
+
+## Diagrama de caso de uso
+
+![RF002](https://uploaddeimagens.com.br/images/002/437/334/full/RF002_uc.png?1571685891)
