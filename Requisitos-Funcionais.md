@@ -111,3 +111,26 @@ O processo de Lematização facilita a classificação por similaridade de unida
 
 ![RF004](https://uploaddeimagens.com.br/images/002/437/611/full/RF004_uc.png?1571689025)
 
+
+## [RF005] Disponibilizar requisição de processamento para Stop Words
+
+
+[![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
+
+
+#### Descrição
+
+Os Stop Words (Palavras Vazias), de acordo com Macedo (2018), “são palavras comuns que normalmente não contribuem para o significado de uma frase”, dentre estas pode-se citar “o”, “a”, “um”, “em”, dentre outras muitas unidades básicas. De acordo com Geitgey (2018), ao aplicar estatística em textos, estas palavras são responsáveis por causar muito ruído (noise) na informação, pois as mesmas frequentemente aparecem com mais facilidade podendo comprometer a qualidade da análise.
+
+#### Especificação
+
+| RF005 | Disponibilizar requisição de processamento para Stop Words |
+|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Referência | [Stop Words] [Pre-processing] [RF005] |
+| Sumário | O caso de uso é responsável pela requisição ao endpoint para o processamento de remoção de Stop Words |
+| Pré-condições | <ul><li>API deve estar rodando</li><li>API recebe query `removeStopWords` </li></ul> |
+| Atores | <ul><li>Client</li><li>LISA</li></ul> |
+| Descrição | <ul><li> API recebe entrada de texo </li> <li> Realiza a remoçãode stop words. </li><li> Devolve string para o client. </li></ul>  |
+| Alternativas | <ul><li>Execução através do pipeline</li></ul> |
+| Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
+
