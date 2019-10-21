@@ -211,20 +211,11 @@ O autor Op. cit. ainda destaca alguns exemplos de caso de uso desta tarefa, como
 
 #### Descrição
 
-De acordo com Geitgey (2018), o objetivo desta etapa consiste em identificar e classificar os substantivos que identificam conceitos presentes no mundo real. O autor cita alguns elementos que estes sistemas comumente classificam:
+Coreference Resolution (Resolução de Correferência) é a última tarefa mencionada por Geitgey (2018), também citada pelo mesmo como uma das mais difíceis etapas de ser implementada no PLN. Salientando que apesar dos avanços na evolução dos algoritmos de Deep Learning, as técnicas utilizadas para esta tarefa são mais precisas, porém não tão perfeitas. Ela consiste em mapear pronomes a seus objetos através das sentenças.
 
-Nomes de pessoas;
-Nomes de empresas;
-Localizações Geográficas;
-Nomes de Produtos;
-Datas e horas;
-Quantidades monetárias;
-Nomes de eventos;
-Para Derczynski et al. (2015) esta tarefa representa uma das principais tarefas de extração de informações. Banerjee (2018) define Named Entity Recognition como:
+> Resolução de núcleo de frase nominal (ou simplesmente resolução de correferência) é o problema de identificar todas as frases nominais (NPs) que se referem à mesma entidade em um texto. O problema da resolução de correferência é fundamental no campo do processamento de linguagem natural (PLN) devido à sua utilidade para outras tarefas de PLN[...]. (STOYANOV et al., 2010)
 
-extração de entidade classifica as entidades nomeadas que estão presentes em um texto em categorias predefinidas como “indivíduos”, “empresas”, “lugares”, “organização”, “cidades”, “datas”, “terminologias de produtos” etc. riqueza de conhecimento semântico para o seu conteúdo e ajuda você a entender prontamente o assunto de qualquer texto. (BANERJEE, 2018)
-O autor Op. cit. ainda destaca alguns exemplos de caso de uso desta tarefa, como a classificação de conteúdo para algoritmos de busca eficiente e suporte ao usuário.
-
+Um exemplo que ilustra esta tarefa pode ser descrito através da seguinte frase: “Joãozinho é um garoto levado, ele não respeita os mais velhos”, o objetivo do algoritmo é identificar que “ele” refere-se à “Joãozinho”.
 
 #### Especificação
 
@@ -238,3 +229,4 @@ O autor Op. cit. ainda destaca alguns exemplos de caso de uso desta tarefa, como
 | Alternativas | <ul><li>Execução através do pipeline</li></ul> |
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
+![RF008](https://uploaddeimagens.com.br/images/002/437/909/full/RF008_uc.png?1571696204)
