@@ -75,3 +75,8 @@ Esta etapa, de acordo com Geitgey (2018), também chamado de Etiquetação Morfo
 | Descrição | <ul><li> API recebe entrada de texo </li> <li> Realiza o part of speech. </li><li> Devolve lista de strings para o client. </li></ul>  |
 | Alternativas | <ul><li>Execução através do pipeline</li></ul> |
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
+
+
+## Diagrama de caso de uso
+
+![RF003](https://uploaddeimagens.com.br/images/002/437/542/full/RF003_uc.png?1571688169)
