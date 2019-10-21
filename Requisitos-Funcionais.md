@@ -130,8 +130,36 @@ Os Stop Words (Palavras Vazias), de acordo com Macedo (2018), “são palavras c
 | Sumário | O caso de uso é responsável pela requisição ao endpoint para o processamento de remoção de Stop Words |
 | Pré-condições | <ul><li>API deve estar rodando</li><li>API recebe query `removeStopWords` </li></ul> |
 | Atores | <ul><li>Client</li><li>LISA</li></ul> |
-| Descrição | <ul><li> API recebe entrada de texo </li> <li> Realiza a remoçãode stop words. </li><li> Devolve string para o client. </li></ul>  |
+| Descrição | <ul><li> API recebe entrada de texo </li> <li> Realiza a remoção de stop words. </li><li> Devolve string para o client. </li></ul>  |
 | Alternativas | <ul><li>Execução através do pipeline</li></ul> |
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
 ![RF005](https://uploaddeimagens.com.br/images/002/437/680/original/RF005_uc.png?1571690086)
+
+
+## [RF006] Disponibilizar requisição de processamento para Dependency Parsing
+
+
+[![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
+
+
+#### Descrição
+
+Esta etapa, segundo Geitgey (2018) consiste em identificar como as palavras contida na sentença relacionam-se entre si. Estabelecendo como objetivo a elaboração de uma árvore (grafo) que atribui uma unidade básica principal, ou raiz, para cada outra palavra existente na sentença, sendo esta unidade raiz o verbo principal da sentença.
+
+> Abordagens baseadas em dependência para análise sintática assumem que a estrutura sintática de uma sentença pode ser analisada em termos de relações de dependência binária entre as unidades léxicas, unidades que no caso mais simples são tomadas para corresponder diretamente aos tokens da sentença. É muito natural representar essa estrutura por um grafo direcionado, com vértices representando tokens de entrada e arestas representando relações de dependência. (BALLESTEROS; NIVRE, 2012)
+
+Esta etapa apresenta uma tarefa de alta complexidade dado que muitas palavras podem ser ambíguas e ocasionalmente gerar erros dependendo do contexto em que estão inseridas, necessitando uma implementação delicada dos algoritmos ou ainda, a utilização de algoritmos já existentes para execução do processamento desta etapa.
+
+#### Especificação
+
+| RF006 | Disponibilizar requisição de processamento para Dependecy Parsing |
+|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Referência | [Dependency Parsing] [Processing] [RF006] |
+| Sumário | O caso de uso é responsável pela requisição ao endpoint para o processamento de remoção de Stop Words |
+| Pré-condições | <ul><li>API deve estar rodando</li><li>API recebe query `dependencyParse` </li></ul> |
+| Atores | <ul><li>Client</li><li>LISA</li></ul> |
+| Descrição | <ul><li> API recebe entrada de texo </li> <li> Realiza o dependecy parsing. </li><li> Devolve string para o client. </li></ul>  |
+| Alternativas | <ul><li>Execução através do pipeline</li></ul> |
+| Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
+
