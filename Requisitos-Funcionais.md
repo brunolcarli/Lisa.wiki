@@ -109,3 +109,5 @@ O processo de Lematização facilita a classificação por similaridade de unida
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
 
+![RF004](https://uploaddeimagens.com.br/images/002/437/611/full/RF004_uc.png?1571689025)
+
