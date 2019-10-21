@@ -28,8 +28,8 @@
     + [Modelos de dados]() `TO-DO`
     + [Tecnologias](https://github.com/brunolcarli/Lisa/wiki/Tecnologias)
 - **Requisitos**:
-    + [Funcionais]() `TO-DO`
-    + [Não Funcionais]() `TO-DO`
+    + [Funcionais](https://github.com/brunolcarli/Lisa/wiki/Requisitos-Funcionais)
+    + [Não Funcionais](https://github.com/brunolcarli/Lisa/wiki/Requisitos-N%C3%A3o-Funcionais)
 - **Requisições e endpoints de acesso**:
     + [Descrição]() `TO-DO`
     + [Queries]() `TO-DO`
@@ -50,6 +50,8 @@
 |------------|--------|------------------------------------------------------------------------------------------------|----------------|
 | 09/10/2019 | 0.0 | <ul><li>Cria  Estrutura da Wiki;</li><li>Adiciona objetivos básicos;</li></ul> | Bruno L. Carli |
 | 10/10/2019 | 0.1 | <ul><li>Adiciona fundamentação teórica;</li><li>Adiciona Metodologia;</li><li>Adiciona Tecnologias;</li></ul> | Bruno L. Carli |
+| 18/10/2019 | 0.2 | <ul><li>Adiciona RF001;</li></ul> | Bruno L. Carli |
+| 21/10/2019 | 0.3 | <ul><li>Adiciona RF002, RF003, RF004, RF005;</li><li>Adiciona link para requisitos funcionais;</li><li>Adiciona link para requisitos não funcionais;</li></ul> | Bruno L. Carli |
 
 <!-- ############################################################################# -->
 <!--                                  Rodapé                                       -->
