@@ -134,3 +134,4 @@ Os Stop Words (Palavras Vazias), de acordo com Macedo (2018), “são palavras c
 | Alternativas | <ul><li>Execução através do pipeline</li></ul> |
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
+![RF005](https://uploaddeimagens.com.br/images/002/437/680/original/RF005_uc.png?1571690086)
