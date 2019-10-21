@@ -37,7 +37,7 @@
 - **Tutoriais**:
     + [Noob Guide]() `TO-DO`
 - [Referências](https://github.com/brunolcarli/Lisa/wiki/Refer%C3%AAncias)
-
+- [Anexos]()
 
 
 <!-- ############################################################################# -->
@@ -51,7 +51,7 @@
 | 09/10/2019 | 0.0 | <ul><li>Cria  Estrutura da Wiki;</li><li>Adiciona objetivos básicos;</li></ul> | Bruno L. Carli |
 | 10/10/2019 | 0.1 | <ul><li>Adiciona fundamentação teórica;</li><li>Adiciona Metodologia;</li><li>Adiciona Tecnologias;</li></ul> | Bruno L. Carli |
 | 18/10/2019 | 0.2 | <ul><li>Adiciona RF001;</li></ul> | Bruno L. Carli |
-| 21/10/2019 | 0.3 | <ul><li>Adiciona RF002, RF003, RF004, RF005;</li><li>Adiciona link para requisitos funcionais;</li><li>Adiciona link para requisitos não funcionais;</li></ul> | Bruno L. Carli |
+| 21/10/2019 | 0.3 | <ul><li>Adiciona RF002, RF003, RF004, RF005, RF006, RF007, RF008;</li><li>Adiciona link para requisitos funcionais;</li><li>Adiciona link para requisitos não funcionais;</li><li>Adiciona Anexos;</li></ul> | Bruno L. Carli |
 
 <!-- ############################################################################# -->
 <!--                                  Rodapé                                       -->
