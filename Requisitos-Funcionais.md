@@ -5,7 +5,7 @@ Nesta seção descreve-se os requisitos funcionais do serviço, definindo as fun
 A segmentação de sentenças, é descrita pelo autor Op. cit. como o ato de fragmentar o texto separando-o em sentenças, Walker et al. (2001) comentam que esta parte do processamento é uma das primeiras etapas importantes para qualquer sistema de PLN.
 
 [![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
-
+Sentence Segmentation
 
 #### Descrição
 
@@ -26,7 +26,7 @@ A API deve receber uma requisição contendo como input uma entada de texto (**s
 
 ## Diagrama de caso de uso
 
-![](https://uploaddeimagens.com.br/images/002/432/507/full/RF001_uc.png?1571433031)
+![](https://uploaddeimagens.com.br/images/002/437/422/original/RF001_uc.png?1571686758)
 
 ## [RF002] Disponibilizar requisição de processamento para Word Tokenization
 
