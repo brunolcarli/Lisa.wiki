@@ -203,7 +203,7 @@ O autor Op. cit. ainda destaca alguns exemplos de caso de uso desta tarefa, como
 
 ![RF007](https://uploaddeimagens.com.br/images/002/437/889/full/RF007.png?1571695557)
 
-## [RF007] Disponibilizar requisição de processamento para Named Entity Recognition
+## [RF008] Disponibilizar requisição de processamento para Named Entity Recognition
 
 
 [![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
