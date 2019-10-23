@@ -326,4 +326,15 @@ Word Polarity é um cálculo aplicado sobre uma ou mais palavras para identifica
 | Alternativas | <ul><li>Execução através do pipeline</li></ul> |
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
+## Diagrama de caso de uso
 
+![RF009 use case](https://uploaddeimagens.com.br/images/002/445/043/full/RF009_usecasde.png?1571868659)
+
+## Diagrama de mapa mental
+
+
+O diagrama de mapa mental a seguir representa a requisição a ser recebida.
+
+`text` deve ser um filtro **List** a ser passado para a requisição `wordPolarity` que deve retornar a resposta processada em `response`;
+
+![RF009 expected endpoint](https://uploaddeimagens.com.br/images/002/445/054/full/RF009_mindmap.png?1571868852)
