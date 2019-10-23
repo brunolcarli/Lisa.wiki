@@ -62,6 +62,14 @@ O Word Tokenization (Tokenização de Palavras), também chamado de atomização
 
 ![RF002](https://uploaddeimagens.com.br/images/002/437/334/full/RF002_uc.png?1571685891)
 
+## Diagrama de Mapa Mental
+
+O diagrama de mapa mental a seguir representa a requisição a ser recebida.
+
+`text` deve ser um filtro **String** a ser passado para a requisição `wordTokenize` que deve retornar a resposta processada em `response`;
+
+![RF002 expected endpoint](https://uploaddeimagens.com.br/images/002/444/952/full/RF002_mindmap.png?1571865907)
+
 ## [RF003] Disponibilizar requisição de processamento para Part of Speech
 
 
