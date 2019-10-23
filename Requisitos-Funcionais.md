@@ -216,7 +216,7 @@ O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 
 `text` deve ser um filtro **String** a ser passado para a requisição `dependencyParse` que deve retornar a resposta processada em `response`;
 
-![RF005 expected endpoint](https://uploaddeimagens.com.br/images/002/444/994/full/RF006_mindmap.png?1571866984)
+![RF006 expected endpoint](https://uploaddeimagens.com.br/images/002/444/994/full/RF006_mindmap.png?1571866984)
 
 ## [RF007] Disponibilizar requisição de processamento para Named Entity Recognition
 
@@ -253,7 +253,17 @@ O autor Op. cit. ainda destaca alguns exemplos de caso de uso desta tarefa, como
 | Alternativas | <ul><li>Execução através do pipeline</li></ul> |
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
+## Diagrama de caso de uso
+
 ![RF007](https://uploaddeimagens.com.br/images/002/437/889/full/RF007.png?1571695557)
+
+## Diagrama de Mapa Mental
+
+O diagrama de mapa mental a seguir representa a requisição a ser recebida.
+
+`text` deve ser um filtro **String** a ser passado para a requisição `namedEntity` que deve retornar a resposta processada em `response`;
+
+![RF008 expected endpoint](https://uploaddeimagens.com.br/images/002/445/002/full/RF007_mindmap.png?1571867295)
 
 ## [RF008] Disponibilizar requisição de processamento para Named Entity Recognition
 
