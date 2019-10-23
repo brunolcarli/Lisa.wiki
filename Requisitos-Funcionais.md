@@ -263,7 +263,7 @@ O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 
 `text` deve ser um filtro **String** a ser passado para a requisição `namedEntity` que deve retornar a resposta processada em `response`;
 
-![RF008 expected endpoint](https://uploaddeimagens.com.br/images/002/445/002/full/RF007_mindmap.png?1571867295)
+![RF007 expected endpoint](https://uploaddeimagens.com.br/images/002/445/002/full/RF007_mindmap.png?1571867295)
 
 ## [RF008] Disponibilizar requisição de processamento para Named Entity Recognition
 
@@ -291,4 +291,16 @@ Um exemplo que ilustra esta tarefa pode ser descrito através da seguinte frase:
 | Alternativas | <ul><li>Execução através do pipeline</li></ul> |
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
+## Diagrama de caso de uso
+
 ![RF008](https://uploaddeimagens.com.br/images/002/437/909/full/RF008_uc.png?1571696204)
+
+## Diagrama de mapa mental
+
+## Diagrama de Mapa Mental
+
+O diagrama de mapa mental a seguir representa a requisição a ser recebida.
+
+`text` deve ser um filtro **String** a ser passado para a requisição `coreferenceResolution` que deve retornar a resposta processada em `response`;
+
+![RF008 expected endpoint](https://uploaddeimagens.com.br/images/002/445/015/full/RF008_mindmap.png?1571867626)
