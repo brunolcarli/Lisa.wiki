@@ -297,7 +297,6 @@ Um exemplo que ilustra esta tarefa pode ser descrito através da seguinte frase:
 
 ## Diagrama de mapa mental
 
-## Diagrama de Mapa Mental
 
 O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 
