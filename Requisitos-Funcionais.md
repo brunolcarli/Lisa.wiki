@@ -204,8 +204,19 @@ Esta etapa apresenta uma tarefa de alta complexidade dado que muitas palavras po
 | Alternativas | <ul><li>Execução através do pipeline</li></ul> |
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
+
+## Diagrama de caso de uso
+
 ![RF006](https://uploaddeimagens.com.br/images/002/437/856/full/RF006_uc.png?1571694571)
 
+
+## Diagrama de Mapa Mental
+
+O diagrama de mapa mental a seguir representa a requisição a ser recebida.
+
+`text` deve ser um filtro **String** a ser passado para a requisição `dependencyParse` que deve retornar a resposta processada em `response`;
+
+![RF005 expected endpoint](https://uploaddeimagens.com.br/images/002/444/994/full/RF006_mindmap.png?1571866984)
 
 ## [RF007] Disponibilizar requisição de processamento para Named Entity Recognition
 
