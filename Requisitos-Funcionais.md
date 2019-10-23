@@ -131,9 +131,18 @@ O processo de Lematização facilita a classificação por similaridade de unida
 | Alternativas | <ul><li>Execução através do pipeline</li></ul> |
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
+## Diagrama de caso de uso
 
 ![RF004](https://uploaddeimagens.com.br/images/002/437/611/full/RF004_uc.png?1571689025)
 
+
+## Diagrama de Mapa Mental
+
+O diagrama de mapa mental a seguir representa a requisição a ser recebida.
+
+`text` deve ser um filtro **String** a ser passado para a requisição `Lemmatize` que deve retornar a resposta processada em `response`;
+
+![RF004 expected endpoint](https://uploaddeimagens.com.br/images/002/444/984/full/RF004_mindmap.png?1571866503)
 
 ## [RF005] Disponibilizar requisição de processamento para Stop Words
 
