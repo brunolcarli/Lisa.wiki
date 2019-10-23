@@ -166,8 +166,17 @@ Os Stop Words (Palavras Vazias), de acordo com Macedo (2018), “são palavras c
 | Alternativas | <ul><li>Execução através do pipeline</li></ul> |
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
+## Diagrama de caso de uso
+
 ![RF005](https://uploaddeimagens.com.br/images/002/437/680/original/RF005_uc.png?1571690086)
 
+## Diagrama de Mapa Mental
+
+O diagrama de mapa mental a seguir representa a requisição a ser recebida.
+
+`text` deve ser um filtro **String** a ser passado para a requisição `removeStopWords` que deve retornar a resposta processada em `response`;
+
+![RF005 expected endpoint](https://uploaddeimagens.com.br/images/002/444/989/full/RF005_mindmap.png?1571866691)
 
 ## [RF006] Disponibilizar requisição de processamento para Dependency Parsing
 
