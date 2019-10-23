@@ -97,6 +97,13 @@ Esta etapa, de acordo com Geitgey (2018), também chamado de Etiquetação Morfo
 
 ![RF003](https://uploaddeimagens.com.br/images/002/437/542/full/RF003_uc.png?1571688169)
 
+## Diagrama de Mapa Mental
+
+O diagrama de mapa mental a seguir representa a requisição a ser recebida.
+
+`text` deve ser um filtro **String** a ser passado para a requisição `partOfSpeech` que deve retornar a resposta processada em `response`;
+
+![RF003 expeted endpoint](https://uploaddeimagens.com.br/images/002/444/977/full/RF003_mindmap.png?1571866275)
 
 ## [RF004] Disponibilizar requisição de processamento para Text Lemmatization
 
