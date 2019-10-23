@@ -303,3 +303,27 @@ O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 `text` deve ser um filtro **String** a ser passado para a requisição `coreferenceResolution` que deve retornar a resposta processada em `response`;
 
 ![RF008 expected endpoint](https://uploaddeimagens.com.br/images/002/445/015/full/RF008_mindmap.png?1571867626)
+
+## [RF008] Disponibilizar requisição de processamento para Named Entity Recognition
+
+
+[![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
+
+
+#### Descrição
+
+Word Polarity é um cálculo aplicado sobre uma ou mais palavras para identificar a polaridade da(s) mesma(s). O polarizador identifica através de um algoritmo léxico se a palavra analisada é **positiva**, **negativa** ou **neutra**, retornando para cada palavra fornecida, um valor entre -1 e 1.
+
+#### Especificação
+
+| RF009 | Disponibilizar requisição de processamento para Word Polarity |
+|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Referência | [Word Polarity] [Sebtiment Analisys] [RF009] |
+| Sumário | O caso de uso é responsável pela requisição ao endpoint para o processamento de Word Polarity|
+| Pré-condições | <ul><li>API deve estar rodando</li><li>API recebe query `wordPolarity` </li></ul> |
+| Atores | <ul><li>Client</li><li>LISA</li></ul> |
+| Descrição | <ul><li> API recebe uma lista de palavras </li> <li> Realiza a polarização de cada palavra da lista. </li><li> Devolve uma lista de **float** para o client. </li></ul>  |
+| Alternativas | <ul><li>Execução através do pipeline</li></ul> |
+| Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
+
+
