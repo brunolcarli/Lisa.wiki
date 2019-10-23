@@ -28,6 +28,14 @@ A API deve receber uma requisição contendo como input uma entada de texto (**s
 
 ![](https://uploaddeimagens.com.br/images/002/437/422/original/RF001_uc.png?1571686758)
 
+## Diagrama de Mapa Mental
+
+O diagrama de mapa mental a seguir representa a requisição a ser recebida.
+
+`text` deve ser um filtro **String** a ser passado para a requisição `sentenceSegmentation` que deve retornar a resposta processada em `response`;
+
+![RF001 expected endpoint](https://uploaddeimagens.com.br/images/002/444/939/full/RF001_mindmap.png?1571865615)
+
 ## [RF002] Disponibilizar requisição de processamento para Word Tokenization
 
 [![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
