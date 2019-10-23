@@ -335,6 +335,6 @@ Word Polarity é um cálculo aplicado sobre uma ou mais palavras para identifica
 
 O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 
-`text` deve ser um filtro **List** a ser passado para a requisição `wordPolarity` que deve retornar a resposta processada em `response`;
+`words` deve ser um filtro **List** a ser passado para a requisição `wordPolarity` que deve retornar a resposta processada em `response`;
 
 ![RF009 expected endpoint](https://uploaddeimagens.com.br/images/002/445/054/full/RF009_mindmap.png?1571868852)
