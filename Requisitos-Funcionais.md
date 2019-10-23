@@ -318,7 +318,7 @@ Word Polarity é um cálculo aplicado sobre uma ou mais palavras para identifica
 
 | RF009 | Disponibilizar requisição de processamento para Word Polarity |
 |---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Referência | [Word Polarity] [Sebtiment Analisys] [RF009] |
+| Referência | [Word Polarity] [Sentiment Analisys] [RF009] |
 | Sumário | O caso de uso é responsável pela requisição ao endpoint para o processamento de Word Polarity|
 | Pré-condições | <ul><li>API deve estar rodando</li><li>API recebe query `wordPolarity` </li></ul> |
 | Atores | <ul><li>Client</li><li>LISA</li></ul> |
@@ -338,3 +338,25 @@ O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 `words` deve ser um filtro **List** a ser passado para a requisição `wordPolarity` que deve retornar a resposta processada em `response`;
 
 ![RF009 expected endpoint](https://uploaddeimagens.com.br/images/002/445/054/full/RF009_mindmap.png?1571868852)
+
+## [RF010] Disponibilizar requisição de processamento para Text Classifier
+
+[![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
+
+
+#### Descrição
+
+Text Classifier é um cálculo de Word Polarity aplicado sobre umum texto. O polarizador identifica através de um algoritmo léxico se o texto analisadao é **positivo**, **negativo** ou **neutro**, retornando um valor entre -1 e 1.
+
+#### Especificação
+
+| RF010 | Disponibilizar requisição de processamento para Text Classifier |
+|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Referência | [Text Classifier] [Sentiment Analisys] [RF010] |
+| Sumário | O caso de uso é responsável pela requisição ao endpoint para o processamento de Text Classifier|
+| Pré-condições | <ul><li>API deve estar rodando</li><li>API recebe query `textClassify` </li></ul> |
+| Atores | <ul><li>Client</li><li>LISA</li></ul> |
+| Descrição | <ul><li> API recebe um texto </li> <li> Realiza a polarização ddo texto. </li><li> Devolve um **float** para o client. </li></ul>  |
+| Alternativas | <ul><li>Execução através do pipeline</li><li>Execução de word polarity</li></ul> |
+| Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
+
