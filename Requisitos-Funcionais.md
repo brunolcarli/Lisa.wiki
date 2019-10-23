@@ -304,8 +304,8 @@ O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 
 ![RF008 expected endpoint](https://uploaddeimagens.com.br/images/002/445/015/full/RF008_mindmap.png?1571867626)
 
-## [RF008] Disponibilizar requisição de processamento para Named Entity Recognition
 
+## [RF009] Disponibilizar requisição de processamento para Word Polarity
 
 [![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
 
