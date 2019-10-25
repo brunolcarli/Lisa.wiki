@@ -360,3 +360,14 @@ Text Classifier é um cálculo de Word Polarity aplicado sobre umum texto. O pol
 | Alternativas | <ul><li>Execução através do pipeline</li><li>Execução de word polarity</li></ul> |
 | Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
 
+## Diagrama de caso de uso
+
+![RF010 usecase](https://uploaddeimagens.com.br/images/002/451/348/full/RF010_uc.png?1572021949)
+
+## Diagrama de mapa mental
+
+O diagrama de mapa mental a seguir representa a requisição a ser recebida.
+
+`text` deve ser um filtro **String** a ser passado para a requisição `textClassify` que deve retornar a resposta processada em `response`;
+
+![RF010 expected request](https://uploaddeimagens.com.br/images/002/451/351/full/RF010_mindmap.png?1572022110)
