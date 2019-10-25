@@ -44,3 +44,6 @@ De uma forma geral, o sistema pode ser, simplificadamente, representado pelo dia
 
 ![Global Use Case](https://uploaddeimagens.com.br/images/002/453/220/full/Global_usecase.png?1572043966)
 
+Os endpoints disponibilizados pela API podem ser representados pelo diagrama de mapa mental a seguir:
+
+![Expected endpoints](https://uploaddeimagens.com.br/images/002/453/242/full/enpoints_mindmap.png?1572045497)
