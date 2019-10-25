@@ -24,7 +24,7 @@
     + [Descrição e fundamentação do projeto](https://github.com/brunolcarli/Lisa/wiki/Descri%C3%A7%C3%A3o-do-Projeto)
     + [Objetivos](https://github.com/brunolcarli/Lisa/wiki/Objetivos)
     + [Metodologia](https://github.com/brunolcarli/Lisa/wiki/Metodologia)
-    + [Arquitetura do serviço]() `TO-DO`
+    + [Arquitetura do serviço](https://github.com/brunolcarli/Lisa/wiki/Arquitetura-do-servi%C3%A7o)
     + [Modelos de dados]() `TO-DO`
     + [Tecnologias](https://github.com/brunolcarli/Lisa/wiki/Tecnologias)
 - **Requisitos**:
@@ -52,7 +52,8 @@
 | 10/10/2019 | 0.1 | <ul><li>Adiciona fundamentação teórica;</li><li>Adiciona Metodologia;</li><li>Adiciona Tecnologias;</li></ul> | Bruno L. Carli |
 | 18/10/2019 | 0.2 | <ul><li>Adiciona RF001;</li></ul> | Bruno L. Carli |
 | 21/10/2019 | 0.3 | <ul><li>Adiciona RF002, RF003, RF004, RF005, RF006, RF007, RF008;</li><li>Adiciona link para requisitos funcionais;</li><li>Adiciona link para requisitos não funcionais;</li><li>Adiciona Anexos;</li></ul> | Bruno L. Carli |
-
+| 23/10/2019 | 0.4 | <ul><li>Adiciona RF009, RF010;</li></ul>| Bruno L. Carli |
+| 25/10/2019 | 0.5 | <ul><li>Adiciona RF011, RF012;</li><li>Adiciona página de arquitetura do serviço;</li><li>Adiciona link para página de arquitetura</ul> | Bruno L. Carli |
 <!-- ############################################################################# -->
 <!--                                  Rodapé                                       -->
 <!-- ############################################################################# -->
