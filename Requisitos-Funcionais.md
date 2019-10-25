@@ -401,3 +401,32 @@ Word Offense Level analisa uma ou mais palavras que, através de um dicionário 
 ## Diagrama de mapa mental
 
 ![RF011 expected endpoint](https://uploaddeimagens.com.br/images/002/453/159/full/RF011_mindmap.png?1572041942)
+
+## [RF012] Disponibilizar requisição de processamento para Text Offense Level
+
+[![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
+
+
+#### Descrição
+
+Text Offense Level analisa um texto que, através de um dicionário léxico identifica cada palavra como sendo ou não uma palavra de cunho ofensivo e calcula uma soma para representar o texto como ofensivo ou não.
+
+#### Especificação
+
+| RF012 | Disponibilizar requisição de processamento para Text Offense Level |
+|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Referência | [Text Offense Level] [Sentiment Analisys] [RF012] |
+| Sumário | O caso de uso é responsável pela requisição ao endpoint para o processamento de Text Offense Level|
+| Pré-condições | <ul><li>API deve estar rodando</li><li>API recebe query `textOffenseLevel` </li></ul> |
+| Atores | <ul><li>Client</li><li>LISA</li></ul> |
+| Descrição | <ul><li> API recebe uma entrada de texto </li> <li> Realiza a análise das palavras. </li><li> Devolve um **float** para o client. </li></ul>  |
+| Alternativas | <ul><li>Execução através do pipeline</li><li>Execução de Word Offense Level</li></ul> |
+| Exceções: | <ul><li>Servidor do serviço está inoperante;</li><ul> |
+
+## Diagrama de caso de uso
+
+![RD012 usecase](https://uploaddeimagens.com.br/images/002/453/165/full/RF012_usecase.png?1572042286)
+
+## Diagrama de mapa mental
+
+![RF012 expected endpoint](https://uploaddeimagens.com.br/images/002/453/167/full/RF012_mindmap.png?1572042337)
