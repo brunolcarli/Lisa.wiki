@@ -38,3 +38,25 @@ A implementação deste requerimento resulta na disponibilidade de comunicação
 ![](https://uploaddeimagens.com.br/images/002/423/298/full/NF001uc.png?1571188233)
 
 <hr /> 
+
+## [NF002] Disponibilizar logs
+
+[![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
+
+Para garantir a auditoria do sistema é necessária a implementação de logs que registrem os eventos corridos no sistema.
+
+Este requisito especifica a necessidade da implementação de um registro permanente de requisições, tentativas de processamento, falhas e entregas realizadas pela plataforma.
+
+#### Especificação
+
+| NF002 | Disponibilizar logs |
+|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Referência | [logging] [auditoria] [NF002]  |
+| Sumário | O caso de uso é responsável por implementar logs do sistema. |
+| Pré-condições | <ul><li> Sistema deve estar em execução. </li> <li> Requisição é recebida. </li> <li> Processamento é iniciado. </li> <li> Sistema entrega resposta. </li> <li> Processamento falha. </li>  </ul> |
+| Atores |  |
+| Descrição |  |
+| Alternativas |  |
+| Exceções: |  |
+
+<hr /> 
