@@ -4,7 +4,7 @@ Nesta seção descreve-se os requisitos funcionais do serviço, definindo as fun
 
 A segmentação de sentenças, é descrita pelo autor Op. cit. como o ato de fragmentar o texto separando-o em sentenças, Walker et al. (2001) comentam que esta parte do processamento é uma das primeiras etapas importantes para qualquer sistema de PLN.
 
-[![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Status-implemented-green.svg)](https://shields.io/)
 
 
 #### Descrição
