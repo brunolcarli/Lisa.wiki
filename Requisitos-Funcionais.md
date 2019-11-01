@@ -101,9 +101,14 @@ Esta etapa, de acordo com Geitgey (2018), também chamado de Etiquetação Morfo
 
 O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 
-`text` deve ser um filtro **String** a ser passado para a requisição `partOfSpeech` que deve retornar a resposta processada em `response`;
+![RF003 expected endpoint](https://uploaddeimagens.com.br/images/002/473/725/full/RF003_mindmap.png?1572640688)
 
-![RF003 expeted endpoint](https://uploaddeimagens.com.br/images/002/444/977/full/RF003_mindmap.png?1571866275)
+`nonTokenizedText` deve ser um filtro **String** a ser passado para a requisição `partOfSpeech` que deve retornar a resposta em uma lista de listas;
+
+`tokenizedText` deve ser um filtro **List** contendo o texto ja atomizado, ou seja, uma lista de palavras a serem fornecidas para `partOfSpeech` que retorna a resposta em uma lista de listas.
+
+- Somente um dos filtros deve ser fornecido e não ambos ao mesmo tempo.
+- Um dos dois filtros deve ser fornecido na requisição.
 
 ## [RF004] Disponibilizar requisição de processamento para Text Lemmatization
 
