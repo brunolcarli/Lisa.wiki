@@ -113,7 +113,7 @@ O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 ## [RF004] Disponibilizar requisição de processamento para Text Lemmatization
 
 
-[![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Status-implemented-green.svg)](https://shields.io/)
 
 
 #### Descrição
