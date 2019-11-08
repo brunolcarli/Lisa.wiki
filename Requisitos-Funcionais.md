@@ -152,7 +152,7 @@ O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 ## [RF005] Disponibilizar requisição de processamento para Stop Words
 
 
-[![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Status-implemented-green.svg)](https://shields.io/)
 
 
 #### Descrição
@@ -181,7 +181,9 @@ O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 
 `text` deve ser um filtro **String** a ser passado para a requisição `removeStopWords` que deve retornar a resposta processada em `response`;
 
-![RF005 expected endpoint](https://uploaddeimagens.com.br/images/002/444/989/full/RF005_mindmap.png?1571866691)
+`algorithm` é um filtro opcional que permite ao cliente selecionar qual framework irá disponibilizar o algoritmo de processamento para a requisição. O Filtro é um campo do tipo **enum** que deve disponibilizar dois valores: `NLTK` para utilizar o algoritmo da biblioteca NLTK e `SPACY` para utilizar o algoritmo da biblioteca spacy. Por padrão, em caso de não escolha, será utilizado o algoritmo da bilbioteca NLTK.
+
+![RF005 expected endpoint](https://uploaddeimagens.com.br/images/002/493/468/full/RF005_mindmap.png?1573253093)
 
 ## [RF006] Disponibilizar requisição de processamento para Dependency Parsing
 
