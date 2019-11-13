@@ -188,8 +188,10 @@ O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 ## [RF006] Disponibilizar requisição de processamento para Dependency Parsing
 
 
-[![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Status-implemented-green.svg)](https://shields.io/)
 
+
+`TODO`: ATUALIZAR DIAGRAMAS
 
 #### Descrição
 
