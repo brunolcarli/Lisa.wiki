@@ -230,8 +230,9 @@ O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 ## [RF007] Disponibilizar requisição de processamento para Named Entity Recognition
 
 
-[![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Status-implemented-green.svg)](https://shields.io/)
 
+> TODO: Remodelar diagramas
 
 #### Descrição
 
