@@ -317,7 +317,7 @@ O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 
 ## [RF009] Disponibilizar requisição de processamento para Word Polarity
 
-[![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Status-implemented-green.svg)](https://shields.io/)
 
 
 #### Descrição
@@ -345,9 +345,9 @@ Word Polarity é um cálculo aplicado sobre uma ou mais palavras para identifica
 
 O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 
-`words` deve ser um filtro **List** a ser passado para a requisição `wordPolarity` que deve retornar a resposta processada em `response`;
+`wordList` deve ser um filtro **List** a ser passado para a requisição `wordPolarity` que deve retornar a resposta processada no formato de duas respostas optativas, que são  `word` e `polarity` respectivamente, trazendo, a palavra processada e sua polaridade;
 
-![RF009 expected endpoint](https://uploaddeimagens.com.br/images/002/445/054/full/RF009_mindmap.png?1571868852)
+![](https://i.ibb.co/m9YmB17/word-Polarity.png)
 
 ## [RF010] Disponibilizar requisição de processamento para Text Classifier
 
