@@ -190,7 +190,7 @@ https://repl.it/
 
 <table align="center"><tr><td align="center" width="9999">
 
-Servidor online estável para hospedagem do serviço em homologação. Possível recurso para hospedagem do serviço em produção.
+Servidor online estável para hospedagem do serviço em homologação. 
 
 <img src="https://miro.medium.com/max/3600/1*fIjRtO5P8zc3pjs0E5hYkw.png" align="center" width="100" alt="Project icon">
 
@@ -199,3 +199,20 @@ https://dashboard.heroku.com/
 ```
 
 </td></tr></table>
+
+## Docker
+
+<table align="center"><tr><td align="center" width="9999">
+
+```
+Docker é um serviço para virtualização de aplicações em containers.
+```
+
+![Docker](https://www.mundodocker.com.br/wp-content/uploads/2015/06/docker_facebook_share.png)
+
+```
+https://www.docker.com/
+```
+
+</td></tr></table>
+
