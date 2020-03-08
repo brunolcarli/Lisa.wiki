@@ -351,7 +351,7 @@ O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 
 ## [RF010] Disponibilizar requisição de processamento para Text Classifier
 
-[![Generic badge](https://img.shields.io/badge/Status-implemented-yellow.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Status-implemented-gree.svg)](https://shields.io/)
 
 
 #### Descrição
