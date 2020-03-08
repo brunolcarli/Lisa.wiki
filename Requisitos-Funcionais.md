@@ -275,7 +275,7 @@ O diagrama de mapa mental a seguir representa a requisição a ser recebida.
 
 ![RF007 expected endpoint](https://uploaddeimagens.com.br/images/002/445/002/full/RF007_mindmap.png?1571867295)
 
-## [RF008] Disponibilizar requisição de processamento para Named Entity Recognition
+## [RF008] Disponibilizar requisição de processamento para Correference Resolution
 
 
 [![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
