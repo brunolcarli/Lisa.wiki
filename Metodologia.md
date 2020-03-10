@@ -70,15 +70,22 @@ Para implementação dos algoritmos e montagem dos dicionários léxicos serão 
 
 ## Cronograma
 
-O cronograma abaixo define as tarefas iterativamente como no modelo especificado para o processo de desenvolvimento, apresentando um total de três iterações onde, no final da terceira iteração prevista para a segunda metade do mês de Junho de 2020 será a entrega do produto de software como serviço, hospedado em um servidor de produção e podendo ser acessada através da internet.
+O cronograma abaixo define as tarefas iterativamente como no modelo especificado para o processo de desenvolvimento, apresentando um total de duas iterações onde, no final da segunda iteração prevista para a segunda metade do mês de Junho de 2020 será a entrega do produto de software como serviço, hospedado em um servidor de produção e podendo ser acessado através da internet.
 
-| **Atividades**                 | Out 1 | Out 2 | Nov 1 | Nov 2 | Dez 1 | Dez 2 | Jan 1 | Jan 2 | Fev 1 | Fev 2 | Mar 1 | Mar 2  | Abr 1 | Abr 2 | Mai 1 | Mai 2 | Jun 1 | Jun 2 |
-|--------------------------------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|--------|-------|-------|-------|-------|-------|-------|
-| Engenharia de Requisitos       |   x   |   x   |   x   |       |       |       |   x   |   x   |       |       |       |    x   |   x   |       |       |       |       |       |
-| Prototipação                   |       |       |   x   |       |       |       |       |   x   |   x   |       |       |        |   x   |   x   |       |       |       |       |
-| Implantação do serviço DEV     |       |       |   x   |   x   |       |       |       |       |   x   |   x   |       |        |       |   x   |   x   |       |       |       |
-| Validação                      |       |       |       |   x   |       |       |       |       |       |   x   |       |        |       |       |   x   |       |       |       |
-| Testes                         |       |       |       |   x   |   x   |       |       |       |       |   x   |   x   |        |       |       |   x   |   x   |       |       |
-| Refinamento do protótipo       |       |       |       |       |   x   |   x   |       |       |       |       |   x   |    x   |       |       |       |   x   |   x   |       |
-| Implantação do serviço HOMOLOG |       |       |       |       |       |   x   |       |       |       |       |       |    x   |       |       |       |       |   x   |       |
-| Implantação do serviço PROD    |       |       |       |       |       |       |       |       |       |       |       |        |       |       |       |       |       |   x   |
+                                  2019                                   2020
+
+
+| **Atividades**           | Out 1 | Out 2 | Nov 1 | Nov 2 | Mar 1 | Mar 2 | Abr 1 | Abr 2 | Mai 1 | Mai 2 | Jun 1 | Jun 2 |
+|--------------------------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
+| Engenharia de Requisitos | o     | o     | o     |       | x     | x     | x     |       |       |       |       |       |
+| Prototipação             |       |       | o     |       |       | x     | x     | x     |       |       |       |       |
+| Validação                |       |       |       | o     |       |       |       | x     | x     |       |       |       |
+| Testes                   |       |       |       |       |       |       |       | x     | x     | x     | x     |       |
+| Refinamento do protótipo |       |       |       |       | x     | x     |       |       | x     | x     | x     |       |
+| Release                  |       |       |       |       |       |       |       |       |       |       |       | x     |
+
+
+**Legenda**:
+
+- `0` : Concluído;
+- `x` : Em andamento;
