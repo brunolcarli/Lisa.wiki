@@ -6,7 +6,7 @@ Descreve-se nesta seção, os requisitos não funcionais dos serviço definindo 
 
 ## [NF001] Disponibilizar serviço GraphQL
 
-[![Generic badge](https://img.shields.io/badge/Status-not_implemented-yellow.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/Status-implemented-green.svg)](https://shields.io/)
 
 A primeira especificação a ser definida é de que o serviço deve disponibilizar uma API graphQL para receber requisições HTTP de consulta, respondendo em um padrão [GraphQL](https://blog.codecasts.com.br/entendendo-o-que-%C3%A9-graphql-atrav%C3%A9s-de-exemplos-c2fa35e8bf63) de dados.
 
