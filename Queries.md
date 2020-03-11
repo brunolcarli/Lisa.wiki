@@ -61,3 +61,63 @@ Resposta da requisição:
 }
 ```
 
+## textOffenseLevel
+
+Esta consulta verifica o nível de ofensividade de uma mensagem, indicando se esta pode possuir conteúdo ofensas e palavrões.
+
+**Parâmetros**:
+    - `text` : *string* : Mensagem a ser processada
+
+## Exemplo de mensagem possivelmente ofensiva
+
+```js
+query {
+  textOffenseLevel(text: "Você está fazendo isso de uma forma burra!"){
+    text
+    average
+    result
+  }
+}
+```
+
+Resposta da requisição:
+
+```json
+  "data": {
+    "textOffenseLevel": {
+      "text": "Você está fazendo isso de uma forma burra!",
+      "average": 0.25,
+      "result": true
+    }
+  }
+}
+```
+
+A API sugere que esta mensagem seja ofensiva (`"result": true`) com uma probabilidade de `0.25` ou, **25%**.
+
+### Exemplo de frase não ofensiva
+
+```json
+query {
+  textOffenseLevel(text: "Concordo, esta parece ser uma boa solução!"){
+    text
+    average
+    result
+  }
+}
+```
+
+Resposta da requisição:
+
+
+```json
+{
+  "data": {
+    "textOffenseLevel": {
+      "text": "Concordo, esta parece ser uma boa solução!",
+      "average": 0,
+      "result": false
+    }
+  }
+}
+```
