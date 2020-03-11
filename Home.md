@@ -32,7 +32,7 @@
     + [Não Funcionais](https://github.com/brunolcarli/Lisa/wiki/Requisitos-N%C3%A3o-Funcionais)
 - **Requisições e endpoints de acesso**:
     + [Descrição]() `TO-DO`
-    + [Queries]() `TO-DO`
+    + [Queries](https://github.com/brunolcarli/Lisa/wiki/Queries)
     + [Mutations]() `TO-DO`
 - **Tutoriais**:
     + [Noob Guide]() `TO-DO`
@@ -54,6 +54,7 @@
 | 21/10/2019 | 0.3 | <ul><li>Adiciona RF002, RF003, RF004, RF005, RF006, RF007, RF008;</li><li>Adiciona link para requisitos funcionais;</li><li>Adiciona link para requisitos não funcionais;</li><li>Adiciona Anexos;</li></ul> | Bruno L. Carli |
 | 23/10/2019 | 0.4 | <ul><li>Adiciona RF009, RF010;</li></ul>| Bruno L. Carli |
 | 25/10/2019 | 0.5 | <ul><li>Adiciona RF011, RF012;</li><li>Adiciona página de arquitetura do serviço;</li><li>Adiciona link para página de arquitetura</ul> | Bruno L. Carli |
+| 10/03/2020 | 0.6 | <ul><li>Implementa RF012;</li><li>Adiciona página de queries do serviço;</li><li>Adiciona link para página de queries</ul> | Bruno L. Carli |
 <!-- ############################################################################# -->
 <!--                                  Rodapé                                       -->
 <!-- ############################################################################# -->
