@@ -97,7 +97,7 @@ A API sugere que esta mensagem seja ofensiva (`"result": true`) com uma probabil
 
 ### Exemplo de frase não ofensiva
 
-```json
+```js
 query {
   textOffenseLevel(text: "Concordo, esta parece ser uma boa solução!"){
     text
