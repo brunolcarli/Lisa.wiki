@@ -121,3 +121,50 @@ Resposta da requisição:
   }
 }
 ```
+
+## wordPolarity
+
+A consulta por `wordPolarity` retorna a polaridade do sentimento detectado em cada termo fornecido em uma lista de palavras. A resposta retorna uma lista contendo objetos que descrevem a palavra processada e a polaridade identificada para a mesma.
+
+**Parâmetros**:
+- `wordList` : *list*:> *str* : Lista de palavras a serem processadas.
+
+```js
+query{
+  wordPolarity(wordList: ["Lindo", "Feio", "Horrível", "Sensato", "Negociável"]) {
+    word
+    polarity
+  }
+}
+```
+
+Resposta da requisição:
+
+```json
+{
+  "data": {
+    "wordPolarity": [
+      {
+        "word": "Lindo",
+        "polarity": 1
+      },
+      {
+        "word": "Feio",
+        "polarity": -1
+      },
+      {
+        "word": "Horrível",
+        "polarity": -1
+      },
+      {
+        "word": "Sensato",
+        "polarity": 1
+      },
+      {
+        "word": "Negociável",
+        "polarity": 0
+      }
+    ]
+  }
+}
+```
