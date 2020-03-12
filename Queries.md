@@ -168,3 +168,37 @@ Resposta da requisição:
   }
 }
 ```
+
+## sentenceSegmentation
+
+Realiza a fragmentação de um texto, separando-o em sentenças.
+
+**Parâmetros**:
+- `text`: *string* : Mensagem a ser processada!
+
+
+### Exemplo de consulta
+
+```js
+query{
+  sentenceSegmentation(text: "Não se deve contar com a minoria silenciosa, pois o silêncio é algo frágil. Um ruído alto... e está tudo acabado. O povo está amedrontado e desorganizado demais. Alguns tiveram a oportunidade de protestar, mas foram como vozes gritando no deserto. O Barulho é Relativo ao Silêncio que o Precede. Quanto Mais Absoluta a Quietude, Mas Devastadoras as Palmas. - V de Vingança")
+}
+```
+
+Resposta da requisição:
+
+```json
+{
+  "data": {
+    "sentenceSegmentation": [
+      "Não se deve contar com a minoria silenciosa, pois o silêncio é algo frágil.",
+      "Um ruído alto... e está tudo acabado.",
+      "O povo está amedrontado e desorganizado demais.",
+      "Alguns tiveram a oportunidade de protestar, mas foram como vozes gritando no deserto.",
+      "O Barulho é Relativo ao Silêncio que o Precede.",
+      "Quanto Mais Absoluta a Quietude, Mas Devastadoras as Palmas.",
+      "- V de Vingança"
+    ]
+  }
+}
+```
