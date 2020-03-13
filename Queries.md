@@ -470,3 +470,115 @@ Resposta da requisição:
   }
 }
 ```
+
+## stemming
+
+Extraí a raiz dot termo de cada palavra fornecida na lista. Retorna uma lisa de objetos contendo o termo original e a raiz extraída.
+
+**Parâmetros*:
+- `wordList` : *list* |> *string : Lista de termos a serem processados;
+
+### Exemplo:
+
+Retorna a raiz do verbo **consulta** no Presente, Pretérito Perfeito e Futuro do presente:
+
+```js
+query{
+  stemming(wordList: [
+    # Presente
+    "consulto", "consultas", "consulta", "consultamos", "consultais", "consultam",
+    # Pretérito Perfeito
+    "consultei", "consultaste", "consultou", "consultamos", "consultastes", "consultaram",
+    # Futuro do Presente
+    "consultarei", "consultarás", "consultará", "consultaremos", "consultareis", "consultarão"
+  ]) {
+    token
+    root
+  }
+}
+```
+
+Resposta da requisição:
+
+```json
+{
+  "data": {
+    "stemming": [
+      {
+        "token": "consulto",
+        "root": "consult"
+      },
+      {
+        "token": "consultas",
+        "root": "consult"
+      },
+      {
+        "token": "consulta",
+        "root": "consult"
+      },
+      {
+        "token": "consultamos",
+        "root": "consult"
+      },
+      {
+        "token": "consultais",
+        "root": "consult"
+      },
+      {
+        "token": "consultam",
+        "root": "consult"
+      },
+      {
+        "token": "consultei",
+        "root": "consult"
+      },
+      {
+        "token": "consultaste",
+        "root": "consult"
+      },
+      {
+        "token": "consultou",
+        "root": "consult"
+      },
+      {
+        "token": "consultamos",
+        "root": "consult"
+      },
+      {
+        "token": "consultastes",
+        "root": "consult"
+      },
+      {
+        "token": "consultaram",
+        "root": "consult"
+      },
+      {
+        "token": "consultarei",
+        "root": "consult"
+      },
+      {
+        "token": "consultarás",
+        "root": "consult"
+      },
+      {
+        "token": "consultará",
+        "root": "consult"
+      },
+      {
+        "token": "consultaremos",
+        "root": "consult"
+      },
+      {
+        "token": "consultareis",
+        "root": "consult"
+      },
+      {
+        "token": "consultarão",
+        "root": "consult"
+      }
+    ]
+  }
+}
+```
+
+Perceba que todas as raízes são a mesma, pois é a mesma raiz que origina todas as vertentes do verbo.
