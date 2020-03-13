@@ -169,6 +169,61 @@ Resposta da requisição:
 }
 ```
 
+## wordOffenseLevel
+
+Recebe uma lista de termos e os classifica como ofensivos ou não. A requisição retorna uma lista de objetos contendo a raiz do termo, um inteiro representando se ofensivo (1) ou não (0) e um booleando representando também se ofensivo ou não.
+
+
+**Parâmetros**
+
+- `wordList` : *List* |> *string* : Lista de termos para serem analisados.
+
+
+## Exemplo
+
+```js
+query{
+    wordOffenseLevel(wordList: ["Burro", "Feio", "Belo", "Azedo"]) {
+        root
+	value
+	isOffensive
+    }
+}
+```
+
+Resposta da requisição:
+
+```json
+{
+  "data": {
+    "wordOffenseLevel": [
+      {
+        "root": "burr",
+        "value": 1,
+        "isOffensive": true
+      },
+      {
+        "root": "fei",
+        "value": 1,
+        "isOffensive": true
+      },
+      {
+        "root": "bel",
+        "value": 0,
+        "isOffensive": false
+      },
+      {
+        "root": "azed",
+        "value": 0,
+        "isOffensive": false
+      }
+    ]
+  }
+}
+```
+
+
+
 ## sentenceSegmentation
 
 Realiza a fragmentação de um texto, separando-o em sentenças.
@@ -198,6 +253,219 @@ Resposta da requisição:
       "O Barulho é Relativo ao Silêncio que o Precede.",
       "Quanto Mais Absoluta a Quietude, Mas Devastadoras as Palmas.",
       "- V de Vingança"
+    ]
+  }
+}
+```
+
+## lemmatize
+
+Extrai o lemma do texto fornecido retornando uma lista dos lemmas extraídos.
+
+**Parâmetros**:
+
+- `text`: *string* : Texto a ser processado;
+
+### Exemplo:
+
+```js
+query{
+  lemmatize(text: "Fui até o mercado e comprei duas sacoladas de legumes e verduras")
+}
+```
+
+Resposta da requisição:
+
+```json
+{
+  "data": {
+    "lemmatize": [
+      "Fui",
+      "até",
+      "o",
+      "mercar",
+      "e",
+      "comprar",
+      "dois",
+      "sacoladas",
+      "de",
+      "legume",
+      "e",
+      "verdura"
+    ]
+  }
+}
+```
+
+## removeStopWords
+
+Remove as palavras vazias do texto fornecido.
+
+**Parâmetros**:
+
+- `text`: *string* : Texto a ser processado;
+
+### Exemplo
+
+```js
+query{
+  removeStopWords(text: "o livro é um mestre que fala mas que não responde. - Platão")
+}
+```
+
+Resposta da requisição:
+
+```json
+{
+  "data": {
+    "removeStopWords": [
+      "livro",
+      "mestre",
+      "fala",
+      "responde",
+      ".",
+      "-",
+      "Platão"
+    ]
+  }
+}
+```
+
+## dependecyParse
+
+Realiza o processamento de análise de relações de dependências, retornando uma lista de objetos contendo dados do termo, os nós filhos e nós ancestrais relacionados à este termo, sendo o termo cada palavra contida na mensagem fornecida.
+
+**Parâmetros**:
+- `text` : *string* : Mensagem a ser processada.
+
+## Exemplo
+
+```js
+query{
+  dependencyParse(text: "Aragorn filho de Arathorn herdeiro de Isildur e do trono de Gondor") {
+    element
+    children
+    ancestors
+  }
+}
+```
+
+Resposta da requisição:
+
+```json
+{
+  "data": {
+    "dependencyParse": [
+      {
+        "element": "Aragorn",
+        "children": [
+          "filho",
+          "Arathorn",
+          "trono"
+        ],
+        "ancestors": []
+      },
+      {
+        "element": "filho",
+        "children": [],
+        "ancestors": [
+          "Aragorn"
+        ]
+      },
+      {
+        "element": "de",
+        "children": [],
+        "ancestors": [
+          "Arathorn",
+          "Aragorn"
+        ]
+      },
+      {
+        "element": "Arathorn",
+        "children": [
+          "de",
+          "herdeiro",
+          "Isildur"
+        ],
+        "ancestors": [
+          "Aragorn"
+        ]
+      },
+      {
+        "element": "herdeiro",
+        "children": [],
+        "ancestors": [
+          "Arathorn",
+          "Aragorn"
+        ]
+      },
+      {
+        "element": "de",
+        "children": [],
+        "ancestors": [
+          "Isildur",
+          "Arathorn",
+          "Aragorn"
+        ]
+      },
+      {
+        "element": "Isildur",
+        "children": [
+          "de"
+        ],
+        "ancestors": [
+          "Arathorn",
+          "Aragorn"
+        ]
+      },
+      {
+        "element": "e",
+        "children": [],
+        "ancestors": [
+          "do",
+          "trono",
+          "Aragorn"
+        ]
+      },
+      {
+        "element": "do",
+        "children": [
+          "e"
+        ],
+        "ancestors": [
+          "trono",
+          "Aragorn"
+        ]
+      },
+      {
+        "element": "trono",
+        "children": [
+          "do",
+          "Gondor"
+        ],
+        "ancestors": [
+          "Aragorn"
+        ]
+      },
+      {
+        "element": "de",
+        "children": [],
+        "ancestors": [
+          "Gondor",
+          "trono",
+          "Aragorn"
+        ]
+      },
+      {
+        "element": "Gondor",
+        "children": [
+          "de"
+        ],
+        "ancestors": [
+          "trono",
+          "Aragorn"
+        ]
+      }
     ]
   }
 }
