@@ -582,3 +582,77 @@ Resposta da requisição:
 ```
 
 Perceba que todas as raízes são a mesma, pois é a mesma raiz que origina todas as vertentes do verbo.
+
+##partOfSpeech
+
+Retorna a etiquetação morfossintática do texto fornecido, retornando uma lista de objetos identificando cada termo, sua etiqueta e descrição processados.
+
+- `text`: *string* : Texto a ser processado;
+
+### Exemplo
+
+```js
+query{
+    partOfSpeech(text: "O rato roeu a roupa do rei de Roma") {
+        token
+        tag
+        description
+    }
+}
+```
+
+Resposta da requisição:
+
+```json
+{
+  "data": {
+    "partOfSpeech": [
+      {
+        "token": "O",
+        "tag": "DET",
+        "description": "artigo"
+      },
+      {
+        "token": "rato",
+        "tag": "NOUN",
+        "description": "substantivo"
+      },
+      {
+        "token": "roeu",
+        "tag": "VERB",
+        "description": "verbo"
+      },
+      {
+        "token": "a",
+        "tag": "DET",
+        "description": "artigo"
+      },
+      {
+        "token": "roupa",
+        "tag": "NOUN",
+        "description": "substantivo"
+      },
+      {
+        "token": "do",
+        "tag": "ADP",
+        "description": "adposição"
+      },
+      {
+        "token": "rei",
+        "tag": "NOUN",
+        "description": "substantivo"
+      },
+      {
+        "token": "de",
+        "tag": "ADP",
+        "description": "adposição"
+      },
+      {
+        "token": "Roma",
+        "tag": "PROPN",
+        "description": "nome próprio"
+      }
+    ]
+  }
+}
+```
