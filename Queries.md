@@ -1037,3 +1037,48 @@ Resposta da requisição:
   }
 }
 ```
+
+##similarity
+
+Compara a similaridade entre dois tokens, retornando um valor entre 0 e 1 indicando a similaridade entre os tokens, sendo 1 o equivalente à igualdade equivalente dos termos.
+
+**Parâmetros**:
+
+- `tokenA` : *string* : Primeiro token.
+- `tokenB`: *string* : Segundo token a ser comparado ao primeiro.
+
+### Exemplo de termos pouco similares:
+
+```js
+query{
+    similarity(tokenA: "Biscoito" tokenB: "Bolacha")
+}
+```
+
+Resposta da requisição:
+
+```json
+{
+  "data": {
+    "similarity": 0.7715245852104398
+  }
+}
+```
+
+### Exemplo de tokens muito similares
+
+```js
+query{
+    similarity(tokenA: "pássaro" tokenB: "pássaro")
+}
+```
+
+Resposta da requisição:
+
+```json
+{
+  "data": {
+    "similarity": 1
+  }
+}
+```
