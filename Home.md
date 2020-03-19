@@ -55,6 +55,8 @@
 | 23/10/2019 | 0.4 | <ul><li>Adiciona RF009, RF010;</li></ul>| Bruno L. Carli |
 | 25/10/2019 | 0.5 | <ul><li>Adiciona RF011, RF012;</li><li>Adiciona página de arquitetura do serviço;</li><li>Adiciona link para página de arquitetura</ul> | Bruno L. Carli |
 | 10/03/2020 | 0.6 | <ul><li>Implementa RF012;</li><li>Adiciona página de queries do serviço;</li><li>Adiciona link para página de queries</ul> | Bruno L. Carli |
+| 19/03/2020 | 0.7 | <ul><li>Implementa consulta por similaridade;</li><li>Implementa consulta de inspeção de tokens;</li><li>Atualiza página de queries</li></ul> | Bruno L. Carli |
+
 <!-- ############################################################################# -->
 <!--                                  Rodapé                                       -->
 <!-- ############################################################################# -->
