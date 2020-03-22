@@ -583,7 +583,7 @@ Resposta da requisição:
 
 Perceba que todas as raízes são a mesma, pois é a mesma raiz que origina todas as vertentes do verbo.
 
-##partOfSpeech
+## partOfSpeech
 
 Retorna a etiquetação morfossintática do texto fornecido, retornando uma lista de objetos identificando cada termo, sua etiqueta e descrição processados.
 
@@ -657,7 +657,7 @@ Resposta da requisição:
 }
 ```
 
-##inspectTokens
+## inspectTokens
 
 Analisa token por token em uma mensagem retornando uma lista de objetos contendo dados informativos de cada token examinado.
 
@@ -1038,7 +1038,7 @@ Resposta da requisição:
 }
 ```
 
-##similarity
+## similarity
 
 Compara a similaridade entre dois tokens, retornando um valor entre 0 e 1 indicando a similaridade entre os tokens, sendo 1 o equivalente à igualdade equivalente dos termos.
 
@@ -1065,7 +1065,7 @@ Resposta da requisição:
 }
 ```
 
-### Exemplo de tokens muito similares
+### Exemplo de termos muito similares
 
 ```js
 query{
