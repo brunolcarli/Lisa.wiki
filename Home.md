@@ -6,7 +6,7 @@
 <img src="https://media.giphy.com/media/NE2WlqYloOOZy/giphy.gif" align="center" width="250" alt="Project icon">
 
 
-# LISA - Lexical Interpreter for Sentiment Analysis
+# LISA - Lexical Interface for Sentiment Analysis
 
 *Guides and docs*
 
@@ -56,6 +56,7 @@
 | 25/10/2019 | 0.5 | <ul><li>Adiciona RF011, RF012;</li><li>Adiciona página de arquitetura do serviço;</li><li>Adiciona link para página de arquitetura</ul> | Bruno L. Carli |
 | 10/03/2020 | 0.6 | <ul><li>Implementa RF012;</li><li>Adiciona página de queries do serviço;</li><li>Adiciona link para página de queries</ul> | Bruno L. Carli |
 | 19/03/2020 | 0.7 | <ul><li>Implementa consulta por similaridade;</li><li>Implementa consulta de inspeção de tokens;</li><li>Atualiza página de queries</li></ul> | Bruno L. Carli |
+| 07/04/2020 | 0.8 | <ul><li>Implementa custom pipeline;</li><li>Atualiza seção de arquitetura da wiki;</li><li>Atualiza página de queries</li></ul> | Bruno L. Carli |
 
 <!-- ############################################################################# -->
 <!--                                  Rodapé                                       -->
