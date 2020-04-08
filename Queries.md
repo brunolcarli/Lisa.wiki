@@ -1,8 +1,8 @@
 Esta página apresenta exemplos das consultas da API, ilustrando as requisições do tipo `query` que serão disponibilizadas.
 
-## textClassifier
+## sentimentExtraction
 
-`textClassifier` realiza a ponderação de uma mensagem polarizando-a em um resultado que varia entre -1 e 1.
+`sentimentExtraction` realiza a ponderação de uma mensagem polarizando-a em um resultado que varia entre -1 e 1.
 
 **Parâmetros**:
     - `text`: *string* : Texto a ser processado
@@ -11,7 +11,7 @@ Esta página apresenta exemplos das consultas da API, ilustrando as requisiçõe
 
 ```js
 query{
-  textClassifier(text: "Adorei o jantar, estava maravilhoso!")
+  sentimentExtraction(text: "Adorei o jantar, estava maravilhoso!")
 }
 ```
 
@@ -20,7 +20,7 @@ Resposta da requisição:
 ```json
 {
   "data": {
-    "textClassifier": 0.06666666666666667
+    "sentimentExtraction": 0.06666666666666667
   }
 }
 ```
@@ -29,7 +29,7 @@ Resposta da requisição:
 
 ```js
 query{
-  textClassifier(text: "Sabia que o sabiá sabia assobiar?")
+  sentimentExtraction(text: "Sabia que o sabiá sabia assobiar?")
 }
 ```
 
@@ -38,7 +38,7 @@ Resposta da requisição:
 ```json
 {
   "data": {
-    "textClassifier": 0
+    "sentimentExtraction": 0
   }
 }
 ```
@@ -47,7 +47,7 @@ Resposta da requisição:
 
 ```js
 query {
-  textClassifier(text:"Infelizmente gostaria de cancelar a assinatura pois os serviços não atendram às expectativas propostas!")
+  sentimentExtraction(text:"Infelizmente gostaria de cancelar a assinatura pois os serviços não atendram às expectativas propostas!")
 }
 ```
 
@@ -56,7 +56,7 @@ Resposta da requisição:
 ```json
 {
   "data": {
-    "textClassifier": -0.011111111111111112
+    "sentimentExtraction": -0.011111111111111112
   }
 }
 ```
@@ -1044,14 +1044,14 @@ Compara a similaridade entre dois tokens, retornando um valor entre 0 e 1 indica
 
 **Parâmetros**:
 
-- `tokenA` : *string* : Primeiro token.
-- `tokenB`: *string* : Segundo token a ser comparado ao primeiro.
+- `first` : *string* : Primeiro token.
+- `second`: *string* : Segundo token a ser comparado ao primeiro.
 
 ### Exemplo de termos pouco similares:
 
 ```js
 query{
-    similarity(tokenA: "Biscoito" tokenB: "Bolacha")
+    similarity(first: "Biscoito" second: "Bolacha")
 }
 ```
 
@@ -1069,7 +1069,7 @@ Resposta da requisição:
 
 ```js
 query{
-    similarity(tokenA: "pássaro" tokenB: "pássaro")
+    similarity(first: "pássaro" second: "pássaro")
 }
 ```
 
@@ -1082,3 +1082,76 @@ Resposta da requisição:
   }
 }
 ```
+
+
+## customPipeline
+
+O `customPipeline` permite a consulta de uma série de operações descritas acima sobre uma mesma entrada de texto. As operações podem ser escolhidas nos filtros da query em diferentes combinações. A requisicão permite que se escolha uma lista de operações de pré-processamento, um redutor de termos (stemmer ou lemmer) e um extrator de informações. A requisição também permite que sejam inspecionados os tokens, a custo de um maior tempo de processamento.
+
+**Filtros**:
+
+- `text` : *string* : **Obrigatório** : Texto a ser processado
+- `preProces` : *list* : Lista de tarefas de pré-processamento.
+- `reducer` : *enum* : Redutor de termo.
+- `dataExtraction` : *enum* : Extrator de dados.
+- `enableTokenInspection`: *boolean* : Permite a inspeção dos tokens: **Default=false**
+
+### Exemplo de requisição
+
+Neste exemplo solicitamos um pipeline que executa a remoção de stop words, remoção de pontuação e retorna se é um texto ofensivo: 
+
+```js
+query{
+  customPipeline(
+    text: "Quero mais é que você vá se danar!"
+    preProcess: [REMOVE_STOPWORDS, REMOVE_PUNCTUATION]
+    dataExtraction:TEXT_OFFENSE
+  ){
+    text
+    chosenPreProcessment
+    chosenReducer
+    chosenDataExtraction
+    output
+    tokenInspection {
+      token
+      isAlpha
+      isAscii
+      isCurrency
+      isDigit
+      isPunct
+      isSpace
+      isStop
+      lemma
+      posTag
+      polarity
+      isOffensive
+      root
+    }
+  }
+}
+```
+
+Resposta da Requisição:
+
+```json
+{
+  "data": {
+    "customPipeline": {
+      "text": "Quero mais é que você vá se danar!",
+      "chosenPreProcessment": [
+        "REMOVE_STOPWORDS",
+        "REMOVE_PUNCTUATION"
+      ],
+      "chosenReducer": null,
+      "chosenDataExtraction": "TEXT_OFFENSE",
+      "output": {
+        "is_offensive": true,
+        "average": 0.3333333333333333
+      },
+      "tokenInspection": []
+    }
+  }
+}
+```
+
+O pipeline customizado pode ser montado da maneira que a lhe for necessário.
