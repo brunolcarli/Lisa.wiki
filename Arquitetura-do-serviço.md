@@ -47,3 +47,13 @@ De uma forma geral, o sistema pode ser, simplificadamente, representado pelo dia
 Os endpoints disponibilizados pela API podem ser representados pelo diagrama de mapa mental a seguir:
 
 ![Expected endpoints](https://uploaddeimagens.com.br/images/002/473/737/original/enpoints_mindmap.png?1572641141)
+
+# Arquitetura de pipelines
+
+As consultas de pipelines permitirão a execução encadeada de operações de processamento de linguagem natural sobre uma mesma entrada de texto em uma única requisição para o serviço. Para tanto foram separas em três principais camadas de operação por qual a entrada será sequencialmente processada. Os diagrama de sequência abaixo ilustra o fluxo do processamento:
+
+![](https://i.ibb.co/pjXctqp/Activity-Custom-Pipeline.png)
+
+O Diagrama de estado de máquina abaixo apresenta as representações dos possíveis tipos de dados de acordo com os processamentos selecionados:
+
+![](https://i.ibb.co/SNW1gcs/cusom-pipeline-statemachine.png)
