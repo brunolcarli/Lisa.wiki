@@ -27,9 +27,6 @@
     + [Arquitetura do serviço](https://github.com/brunolcarli/Lisa/wiki/Arquitetura-do-servi%C3%A7o)
     + [Modelos de dados]() `TO-DO`
     + [Tecnologias](https://github.com/brunolcarli/Lisa/wiki/Tecnologias)
-- **Requisitos**:
-    + [Funcionais](https://github.com/brunolcarli/Lisa/wiki/Requisitos-Funcionais)
-    + [Não Funcionais](https://github.com/brunolcarli/Lisa/wiki/Requisitos-N%C3%A3o-Funcionais)
 - **Requisições e endpoints de acesso**:
     + [Descrição]() `TO-DO`
     + [Queries](https://github.com/brunolcarli/Lisa/wiki/Queries)
