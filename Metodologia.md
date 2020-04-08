@@ -77,11 +77,11 @@ O cronograma abaixo define as tarefas iterativamente como no modelo especificado
 
 | **Atividades**           | Out 1 | Out 2 | Nov 1 | Nov 2 | Mar 1 | Mar 2 | Abr 1 | Abr 2 | Mai 1 | Mai 2 | Jun 1 | Jun 2 |
 |--------------------------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Engenharia de Requisitos | o     | o     | o     |       | x     | x     | x     |       |       |       |       |       |
-| Prototipação             |       |       | o     |       |       | x     | x     | x     |       |       |       |       |
+| Engenharia de Requisitos | o     | o     | o     |       | o     | o     | x     |       |       |       |       |       |
+| Prototipação             |       |       | o     |       |       | o     | x     | x     |       |       |       |       |
 | Validação                |       |       |       | o     |       |       |       | x     | x     |       |       |       |
 | Testes                   |       |       |       |       |       |       |       | x     | x     | x     | x     |       |
-| Refinamento do protótipo |       |       |       |       | x     | x     |       |       | x     | x     | x     |       |
+| Refinamento do protótipo |       |       |       |       | o     | o     |       |       | x     | x     | x     |       |
 | Release                  |       |       |       |       |       |       |       |       |       |       |       | x     |
 
 
