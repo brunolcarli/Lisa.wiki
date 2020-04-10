@@ -75,7 +75,7 @@ query {
   textOffenseLevel(text: "Você está fazendo isso de uma forma burra!"){
     text
     average
-    result
+    isOffensive
   }
 }
 ```
@@ -87,7 +87,7 @@ Resposta da requisição:
     "textOffenseLevel": {
       "text": "Você está fazendo isso de uma forma burra!",
       "average": 0.25,
-      "result": true
+      "isOffensive": true
     }
   }
 }
@@ -102,7 +102,7 @@ query {
   textOffenseLevel(text: "Concordo, esta parece ser uma boa solução!"){
     text
     average
-    result
+    isOffensive
   }
 }
 ```
@@ -116,7 +116,7 @@ Resposta da requisição:
     "textOffenseLevel": {
       "text": "Concordo, esta parece ser uma boa solução!",
       "average": 0,
-      "result": false
+      "isOffensive": false
     }
   }
 }
@@ -132,7 +132,7 @@ A consulta por `wordPolarity` retorna a polaridade do sentimento detectado em ca
 ```js
 query{
   wordPolarity(wordList: ["Lindo", "Feio", "Horrível", "Sensato", "Negociável"]) {
-    word
+    token
     polarity
   }
 }
@@ -145,23 +145,23 @@ Resposta da requisição:
   "data": {
     "wordPolarity": [
       {
-        "word": "Lindo",
+        "token": "Lindo",
         "polarity": 1
       },
       {
-        "word": "Feio",
+        "token": "Feio",
         "polarity": -1
       },
       {
-        "word": "Horrível",
+        "token": "Horrível",
         "polarity": -1
       },
       {
-        "word": "Sensato",
+        "token": "Sensato",
         "polarity": 1
       },
       {
-        "word": "Negociável",
+        "token": "Negociável",
         "polarity": 0
       }
     ]
@@ -184,7 +184,7 @@ Recebe uma lista de termos e os classifica como ofensivos ou não. A requisiçã
 ```js
 query{
     wordOffenseLevel(wordList: ["Burro", "Feio", "Belo", "Azedo"]) {
-        root
+        token
 	value
 	isOffensive
     }
@@ -198,22 +198,22 @@ Resposta da requisição:
   "data": {
     "wordOffenseLevel": [
       {
-        "root": "burr",
+        "token": "burr",
         "value": 1,
         "isOffensive": true
       },
       {
-        "root": "fei",
+        "token": "fei",
         "value": 1,
         "isOffensive": true
       },
       {
-        "root": "bel",
+        "token": "bel",
         "value": 0,
         "isOffensive": false
       },
       {
-        "root": "azed",
+        "token": "azed",
         "value": 0,
         "isOffensive": false
       }
@@ -309,7 +309,13 @@ Remove as palavras vazias do texto fornecido.
 
 ```js
 query{
-  removeStopWords(text: "o livro é um mestre que fala mas que não responde. - Platão")
+  removeStopWords(text: "o livro é um mestre que fala mas que não responde. - Platão") {
+    inputedData
+    textOutput
+    listOutput
+    removedTokensCount
+    removedTokens
+  }
 }
 ```
 
@@ -318,15 +324,29 @@ Resposta da requisição:
 ```json
 {
   "data": {
-    "removeStopWords": [
-      "livro",
-      "mestre",
-      "fala",
-      "responde",
-      ".",
-      "-",
-      "Platão"
-    ]
+    "removeStopWords": {
+      "inputedData": "o livro é um mestre que fala mas que não responde. - Platão",
+      "textOutput": "livro mestre fala responde.- Platão",
+      "listOutput": [
+        "livro",
+        "mestre",
+        "fala",
+        "responde",
+        ".",
+        "-",
+        "Platão"
+      ],
+      "removedTokensCount": 7,
+      "removedTokens": [
+        "o",
+        "é",
+        "um",
+        "que",
+        "mas",
+        "que",
+        "não"
+      ]
+    }
   }
 }
 ```
