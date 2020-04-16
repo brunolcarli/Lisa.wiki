@@ -310,6 +310,43 @@ Resposta da requisição:
 }
 ```
 
+## removePunctuation
+
+Remove a pontuação contida no texto fornecido. Retorna uma lista de tokens que não sejam pontuação.
+
+**Parâmetros**:
+
+- `text`: *string* : Texto a ser processado;
+
+### Exemplo de consulta
+
+```js
+query{
+  removePunctuation(text: "Olá, boa tarde! Eu vim para a entrevista de emprego.")
+}
+```
+
+Resposta da requisição:
+
+```json
+{
+  "data": {
+    "removePunctuation": [
+      "Olá",
+      "boa",
+      "tarde",
+      "Eu",
+      "vim",
+      "para",
+      "a",
+      "entrevista",
+      "de",
+      "emprego"
+    ]
+  }
+}
+```
+
 
 ## lemmatize
 
