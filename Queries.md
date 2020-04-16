@@ -226,7 +226,7 @@ Resposta da requisição:
 
 ## sentenceSegmentation
 
-Realiza a fragmentação de um texto, separando-o em sentenças.
+Realiza a fragmentação de um texto, separando-o em sentenças. A consulta retorna o texto fornecido, uma lista de sentenças extraídas do texto bruto processado e um campo informando quantas sentenças foram encontradas.
 
 **Parâmetros**:
 - `text`: *string* : Mensagem a ser processada!
@@ -236,7 +236,11 @@ Realiza a fragmentação de um texto, separando-o em sentenças.
 
 ```js
 query{
-  sentenceSegmentation(text: "Não se deve contar com a minoria silenciosa, pois o silêncio é algo frágil. Um ruído alto... e está tudo acabado. O povo está amedrontado e desorganizado demais. Alguns tiveram a oportunidade de protestar, mas foram como vozes gritando no deserto. O Barulho é Relativo ao Silêncio que o Precede. Quanto Mais Absoluta a Quietude, Mas Devastadoras as Palmas. - V de Vingança")
+  sentenceSegmentation(text: "Não se deve contar com a minoria silenciosa, pois o silêncio é algo frágil. Um ruído alto... e está tudo acabado. O povo está amedrontado e desorganizado demais. Alguns tiveram a oportunidade de protestar, mas foram como vozes gritando no deserto. O Barulho é Relativo ao Silêncio que o Precede. Quanto Mais Absoluta a Quietude, Mas Devastadoras as Palmas. - V de Vingança") {
+    inputedData
+    numSentences
+    output
+  }
 }
 ```
 
@@ -245,15 +249,19 @@ Resposta da requisição:
 ```json
 {
   "data": {
-    "sentenceSegmentation": [
-      "Não se deve contar com a minoria silenciosa, pois o silêncio é algo frágil.",
-      "Um ruído alto... e está tudo acabado.",
-      "O povo está amedrontado e desorganizado demais.",
-      "Alguns tiveram a oportunidade de protestar, mas foram como vozes gritando no deserto.",
-      "O Barulho é Relativo ao Silêncio que o Precede.",
-      "Quanto Mais Absoluta a Quietude, Mas Devastadoras as Palmas.",
-      "- V de Vingança"
-    ]
+    "sentenceSegmentation": {
+      "inputedData": "Não se deve contar com a minoria silenciosa, pois o silêncio é algo frágil. Um ruído alto... e está tudo acabado. O povo está amedrontado e desorganizado demais. Alguns tiveram a oportunidade de protestar, mas foram como vozes gritando no deserto. O Barulho é Relativo ao Silêncio que o Precede. Quanto Mais Absoluta a Quietude, Mas Devastadoras as Palmas. - V de Vingança",
+      "numSentences": 7,
+      "output": [
+        "Não se deve contar com a minoria silenciosa, pois o silêncio é algo frágil.",
+        "Um ruído alto... e está tudo acabado.",
+        "O povo está amedrontado e desorganizado demais.",
+        "Alguns tiveram a oportunidade de protestar, mas foram como vozes gritando no deserto.",
+        "O Barulho é Relativo ao Silêncio que o Precede.",
+        "Quanto Mais Absoluta a Quietude, Mas Devastadoras as Palmas.",
+        "- V de Vingança"
+      ]
+    }
   }
 }
 ```
