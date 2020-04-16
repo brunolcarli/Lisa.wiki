@@ -54,6 +54,7 @@
 | 10/03/2020 | 0.6 | <ul><li>Implementa RF012;</li><li>Adiciona página de queries do serviço;</li><li>Adiciona link para página de queries</ul> | Bruno L. Carli |
 | 19/03/2020 | 0.7 | <ul><li>Implementa consulta por similaridade;</li><li>Implementa consulta de inspeção de tokens;</li><li>Atualiza página de queries</li></ul> | Bruno L. Carli |
 | 07/04/2020 | 0.8 | <ul><li>Implementa custom pipeline;</li><li>Atualiza seção de arquitetura da wiki;</li><li>Atualiza página de queries</li></ul> | Bruno L. Carli |
+| 16/04/2020 | 0.9 | <ul><li>Implementa consulta de remoção de pontuações;</li><li>Atualiza página de queries</li></ul> | Bruno L. Carli |
 
 <!-- ############################################################################# -->
 <!--                                  Rodapé                                       -->
