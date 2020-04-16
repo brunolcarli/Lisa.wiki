@@ -1,5 +1,24 @@
 Esta página apresenta exemplos das consultas da API, ilustrando as requisições do tipo `query` que serão disponibilizadas.
 
+## Índice rápido
+
+- [sentiment extraction](https://github.com/brunolcarli/Lisa/wiki/Queries#sentimentextraction)
+- [text offense level](https://github.com/brunolcarli/Lisa/wiki/Queries#textoffenselevel)
+- [word polarity](https://github.com/brunolcarli/Lisa/wiki/Queries#wordpolarity)
+- [word offense level](https://github.com/brunolcarli/Lisa/wiki/Queries#wordoffenselevel)
+- [sentence segmentation](https://github.com/brunolcarli/Lisa/wiki/Queries#sentencesegmentation)
+- [tokenize](https://github.com/brunolcarli/Lisa/wiki/Queries#wordtokenize)
+- [remove puncts](https://github.com/brunolcarli/Lisa/wiki/Queries#removepunctuation)
+- [lemming](https://github.com/brunolcarli/Lisa/wiki/Queries#lemmatize)
+- [stemming](https://github.com/brunolcarli/Lisa/wiki/Queries#stemming)
+- [remove stop words](https://github.com/brunolcarli/Lisa/wiki/Queries#removestopwords)
+- [dependency parsing](https://github.com/brunolcarli/Lisa/wiki/Queries#dependecyparse)
+- [part of speech tagging](https://github.com/brunolcarli/Lisa/wiki/Queries#partofspeech)
+- [token inspection](https://github.com/brunolcarli/Lisa/wiki/Queries#inspecttokens)
+- [token similarity](https://github.com/brunolcarli/Lisa/wiki/Queries#similarity)
+- [custom pipeline](https://github.com/brunolcarli/Lisa/wiki/Queries#custompipeline)
+
+
 ## sentimentExtraction
 
 `sentimentExtraction` realiza a ponderação de uma mensagem polarizando-a em um resultado que varia entre -1 e 1.
