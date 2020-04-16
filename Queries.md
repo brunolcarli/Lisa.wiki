@@ -258,6 +258,51 @@ Resposta da requisição:
 }
 ```
 
+## wordTokenize
+
+Realiza a atomização da sentença fornecida, retornando um objeto contendo o texto fornecido, a saída contendo a  lista de tokens encontrados na sentença e um campo indicando a quantia de tokens encontrados.
+
+**Parâmetros**:
+- `text`: *string* : Mensagem a ser processada!
+
+### Exemplo de requisição
+
+```js
+query{
+  wordTokenize(text: "O rato roeu a roupa do rei de Roma.") {
+    inputedData
+    output
+    numTokens
+  }
+}
+```
+
+Resposta da requisição:
+
+```json
+{
+  "data": {
+    "wordTokenize": {
+      "inputedData": "O rato roeu a roupa do rei de Roma.",
+      "output": [
+        "O",
+        "rato",
+        "roeu",
+        "a",
+        "roupa",
+        "do",
+        "rei",
+        "de",
+        "Roma",
+        "."
+      ],
+      "numTokens": 10
+    }
+  }
+}
+```
+
+
 ## lemmatize
 
 Extrai o lemma do texto fornecido retornando uma lista dos lemmas extraídos.
