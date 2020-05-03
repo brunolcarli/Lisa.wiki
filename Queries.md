@@ -2,20 +2,21 @@ Esta página apresenta exemplos das consultas da API, ilustrando as requisiçõe
 
 ## Índice rápido
 
-- [sentiment extraction](https://github.com/brunolcarli/Lisa/wiki/Queries#sentimentextraction)
-- [text offense level](https://github.com/brunolcarli/Lisa/wiki/Queries#textoffenselevel)
-- [word polarity](https://github.com/brunolcarli/Lisa/wiki/Queries#wordpolarity)
-- [word offense level](https://github.com/brunolcarli/Lisa/wiki/Queries#wordoffenselevel)
-- [sentence segmentation](https://github.com/brunolcarli/Lisa/wiki/Queries#sentencesegmentation)
-- [tokenize](https://github.com/brunolcarli/Lisa/wiki/Queries#wordtokenize)
-- [remove puncts](https://github.com/brunolcarli/Lisa/wiki/Queries#removepunctuation)
+- [extração de sentimento](https://github.com/brunolcarli/Lisa/wiki/Queries#sentimentextraction)
+- [extração de sentimento em lote](https://github.com/brunolcarli/Lisa/wiki/Queries#sentimentBatchExtraction)
+- [nível ofensivo do texto](https://github.com/brunolcarli/Lisa/wiki/Queries#textoffenselevel)
+- [polaridade das palavras](https://github.com/brunolcarli/Lisa/wiki/Queries#wordpolarity)
+- [nível ofensivo das palavras](https://github.com/brunolcarli/Lisa/wiki/Queries#wordoffenselevel)
+- [segmentação de sentenças](https://github.com/brunolcarli/Lisa/wiki/Queries#sentencesegmentation)
+- [tokenização](https://github.com/brunolcarli/Lisa/wiki/Queries#wordtokenize)
+- [remoção de pontuação](https://github.com/brunolcarli/Lisa/wiki/Queries#removepunctuation)
 - [lemming](https://github.com/brunolcarli/Lisa/wiki/Queries#lemmatize)
 - [stemming](https://github.com/brunolcarli/Lisa/wiki/Queries#stemming)
-- [remove stop words](https://github.com/brunolcarli/Lisa/wiki/Queries#removestopwords)
+- [remoção de stop words](https://github.com/brunolcarli/Lisa/wiki/Queries#removestopwords)
 - [dependency parsing](https://github.com/brunolcarli/Lisa/wiki/Queries#dependecyparse)
-- [part of speech tagging](https://github.com/brunolcarli/Lisa/wiki/Queries#partofspeech)
-- [token inspection](https://github.com/brunolcarli/Lisa/wiki/Queries#inspecttokens)
-- [token similarity](https://github.com/brunolcarli/Lisa/wiki/Queries#similarity)
+- [etiquetação morfossintática](https://github.com/brunolcarli/Lisa/wiki/Queries#partofspeech)
+- [inspeção de tokens](https://github.com/brunolcarli/Lisa/wiki/Queries#inspecttokens)
+- [similaridade de termos](https://github.com/brunolcarli/Lisa/wiki/Queries#similarity)
 - [custom pipeline](https://github.com/brunolcarli/Lisa/wiki/Queries#custompipeline)
 
 
@@ -1284,3 +1285,115 @@ Resposta da Requisição:
 ```
 
 O pipeline customizado pode ser montado da maneira que a lhe for necessário.
+
+
+## sentimentBatchExtraction
+
+Esta consulta permite a extração de sentimento sobre uma lista de textos fornecida como entrada. No exemplo abaixo é analisado os dez últimos twits com a tag #bolsonaro no twitter, no dia 3 de Maio de 2020 às 13:59.
+
+Requisição:
+
+```js
+query{
+  sentimentBatchExtraction(
+    textList: [
+      "Bolsonaro já teve covid. Foi isso o que o Eduardo disse à Fox (ele não mentiria para o Fox). Sendo assim, ele não tem mais medo de se infectar. E é sobre isso o que se trata, se ele não está em risco \"e daí?\". A ida dele ao povo é sobre ele e seu ego, nada tem a ver com o povo.",
+      "Eu tinha dúvida... Acabei com ela... Bolsonaro será reeleito no PRIMEIRO TURNO EM 2022!!",
+      "Se o bom senso não parar vocês, o  covid 19 vai.",
+      "BOLSONARO JUNTO AO POVO HOJE EM MANIFESTAÇÃO EM SEU APOIO E RESPOSTA AO ... https://youtu.be/eTzHsPp1D8w via @YouTube",
+      "Lindo ver o Povo ao lado do Bolsonaro!",
+      "Chata é vc com essa porra de fechado com Bolsonaro vai tomar no cu",
+      "Sólitos todos @jairbolsonaro é só convocar Capitão .",
+      "O irresponsável deve ser denúncia a defensoria do menor e do adolescente por expor a fraquejada que é menor.",
+      "Quero ver afastar, vcs não sabem onde estão mexendo! Novamente, quero ver derrubar o Bolsonaro!!!!!!! Nunca serão, a turma do quanto pior melhor. O povo vai pra rua, guerra civil a vista! Oi deixam o PR governar ou sentirão a ira do povo. Recado está dado.",
+      "Nosso capitão é honesto! O impossível aconteceu, o que a gente mais se perguntava: será que não existe político honesto? A resposta é BOLSONARO"
+    ]
+  ){
+    count
+    positiveOccurrencesCount
+    neutralOccurrencesCount
+    negativeOccurrencesCount
+    positivePercentage
+    neutralPercentage
+    negativePercentage
+    totalSentiment
+    positiveSentiments{
+      text
+      sentiment
+    }
+    neutralSentiments{
+      text
+      sentiment
+    }
+    negativeSentiments{
+      text
+      sentiment
+    }
+  }
+}
+```
+
+Resposta:
+
+```json
+{
+  "data": {
+    "sentimentBatchExtraction": {
+      "count": 10,
+      "positiveOccurrencesCount": 3,
+      "neutralOccurrencesCount": 4,
+      "negativeOccurrencesCount": 3,
+      "positivePercentage": 0.3,
+      "neutralPercentage": 0.4,
+      "negativePercentage": 0.3,
+      "totalSentiment": -0.27348484848484844,
+      "positiveSentiments": [
+        {
+          "text": "Lindo ver o Povo ao lado do Bolsonaro!",
+          "sentiment": 0.2
+        },
+        {
+          "text": "Quero ver afastar, vcs não sabem onde estão mexendo! Novamente, quero ver derrubar o Bolsonaro!!!!!!! Nunca serão, a turma do quanto pior melhor. O povo vai pra rua, guerra civil a vista! Oi deixam o PR governar ou sentirão a ira do povo. Recado está dado.",
+          "sentiment": 0.06060606060606061
+        },
+        {
+          "text": "Nosso capitão é honesto! O impossível aconteceu, o que a gente mais se perguntava: será que não existe político honesto? A resposta é BOLSONARO",
+          "sentiment": 0.09090909090909093
+        }
+      ],
+      "neutralSentiments": [
+        {
+          "text": "Eu tinha dúvida... Acabei com ela... Bolsonaro será reeleito no PRIMEIRO TURNO EM 2022!!",
+          "sentiment": 0.0
+        },
+        {
+          "text": "BOLSONARO JUNTO AO POVO HOJE EM MANIFESTAÇÃO EM SEU APOIO E RESPOSTA AO ... https://youtu.be/eTzHsPp1D8w via @YouTube",
+          "sentiment": 0.0
+        },
+        {
+          "text": "Sólitos todos @jairbolsonaro é só convocar Capitão .",
+          "sentiment": 0.0
+        },
+        {
+          "text": "O irresponsável deve ser denúncia a defensoria do menor e do adolescente por expor a fraquejada que é menor.",
+          "sentiment": 0.0
+        }
+      ],
+      "negativeSentiments": [
+        {
+          "text": "Bolsonaro já teve covid. Foi isso o que o Eduardo disse à Fox (ele não mentiria para o Fox). Sendo assim, ele não tem mais medo de se infectar. E é sobre isso o que se trata, se ele não está em risco \"e daí?\". A ida dele ao povo é sobre ele e seu ego, nada tem a ver com o povo.",
+          "sentiment": -0.08333333333333333
+        },
+        {
+          "text": "Se o bom senso não parar vocês, o  covid 19 vai.",
+          "sentiment": -0.16666666666666666
+        },
+        {
+          "text": "Chata é vc com essa porra de fechado com Bolsonaro vai tomar no cu",
+          "sentiment": -0.375
+        }
+      ]
+    }
+  }
+}
+```
