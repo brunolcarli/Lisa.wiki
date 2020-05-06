@@ -75,17 +75,17 @@ O cronograma abaixo define as tarefas iterativamente como no modelo especificado
                                   2019                                   2020
 
 
-| **Atividades**           | Out 1 | Out 2 | Nov 1 | Nov 2 | Mar 1 | Mar 2 | Abr 1 | Abr 2 | Mai 1 | Mai 2 | Jun 1 | Jun 2 |
-|--------------------------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Engenharia de Requisitos | o     | o     | o     |       | o     | o     | x     |       |       |       |       |       |
-| Prototipação             |       |       | o     |       |       | o     | x     | x     |       |       |       |       |
-| Validação                |       |       |       | o     |       |       |       | x     | x     |       |       |       |
-| Testes                   |       |       |       |       |       |       |       | x     | x     | x     | x     |       |
-| Refinamento do protótipo |       |       |       |       | o     | o     |       |       | x     | x     | x     |       |
-| Release                  |       |       |       |       |       |       |       |       |       |       |       | x     |
+| **Atividades**           | Out 1 | Out 2 | Nov 1 | Nov 2 | Mar 1 | Mar 2 | Abr 1 | Abr 2 | Mai 1 | Mai 2 |
+|--------------------------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
+| Engenharia de Requisitos | o     | o     | o     |       | o     | o     | o     |       |       |       |
+| Prototipação             |       |       | o     |       |       | o     | o     | o     |       |       |
+| Validação                |       |       |       | o     |       |       |       | o     | x     |       |
+| Testes                   |       |       |       |       |       |       |       | o     | x     |       |
+| Refinamento do protótipo |       |       |       |       | o     | o     |       |       | x     |       |
+| Release                  |       |       |       |       |       |       |       |       |       |   x   |
 
 
 **Legenda**:
 
-- `0` : Concluído;
+- `o` : Concluído;
 - `x` : Em andamento;
