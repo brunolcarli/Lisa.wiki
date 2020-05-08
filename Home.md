@@ -30,9 +30,8 @@
 - **Requisições e endpoints de acesso**:
     + [Descrição]() `TO-DO`
     + [Queries](https://github.com/brunolcarli/Lisa/wiki/Queries)
-    + [Mutations]() `TO-DO`
 - **Tutoriais**:
-    + [Noob Guide]() `TO-DO`
+    + [Noob Guide - Get Started](https://github.com/brunolcarli/Lisa/wiki/Noob-Guide---Get-Started)
 - [Referências](https://github.com/brunolcarli/Lisa/wiki/Refer%C3%AAncias)
 - [Anexos](https://github.com/brunolcarli/Lisa/wiki/Anexos)
 
@@ -55,6 +54,7 @@
 | 19/03/2020 | 0.7 | <ul><li>Implementa consulta por similaridade;</li><li>Implementa consulta de inspeção de tokens;</li><li>Atualiza página de queries</li></ul> | Bruno L. Carli |
 | 07/04/2020 | 0.8 | <ul><li>Implementa custom pipeline;</li><li>Atualiza seção de arquitetura da wiki;</li><li>Atualiza página de queries</li></ul> | Bruno L. Carli |
 | 16/04/2020 | 0.9 | <ul><li>Implementa consulta de remoção de pontuações;</li><li>Atualiza página de queries</li></ul> | Bruno L. Carli |
+| 07/05/2020 | 0.10 | <ul><li>Disponibiliza Get Started ilustrado;</li></ul> | Bruno L. Carli |
 
 <!-- ############################################################################# -->
 <!--                                  Rodapé                                       -->
