@@ -83,6 +83,13 @@ Link: https://www.nltk.org/
 </td></tr></table>
 
 
+## SpaCy
+
+```
+https://spacy.io/
+```
+
+
 ## Docker
 
 ```
