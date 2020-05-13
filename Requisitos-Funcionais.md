@@ -2,7 +2,7 @@ Nesta seção descreve-se os requisitos funcionais do serviço, definindo as fun
 
 ## [RF001] Disponibilizar requisição de processamento para Sentence Segmentation
 
-A segmentação de sentenças, é descrita pelo autor Op. cit. como o ato de fragmentar o texto separando-o em sentenças, Walker et al. (2001) comentam que esta parte do processamento é uma das primeiras etapas importantes para qualquer sistema de PLN.
+A segmentação de sentenças, é descrita pelo autor Geitgey como o ato de fragmentar o texto separando-o em sentenças, Walker et al. (2001) comentam que esta parte do processamento é uma das primeiras etapas importantes para qualquer sistema de PLN.
 
 [![Generic badge](https://img.shields.io/badge/Status-implemented-green.svg)](https://shields.io/)
 
