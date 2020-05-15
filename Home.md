@@ -32,6 +32,9 @@
     + [Queries](https://github.com/brunolcarli/Lisa/wiki/Queries)
 - **Tutoriais**:
     + [Noob Guide - Get Started](https://github.com/brunolcarli/Lisa/wiki/Noob-Guide---Get-Started)
+- **Estudos de caso**:
+    + [Analisando sentimento em publicações do twitter](https://github.com/brunolcarli/Lisa/wiki/Estudo-de-Caso:-Analisando-publica%C3%A7%C3%B5es-do-twitter)
+
 - [Referências](https://github.com/brunolcarli/Lisa/wiki/Refer%C3%AAncias)
 - [Anexos](https://github.com/brunolcarli/Lisa/wiki/Anexos)
 
@@ -55,6 +58,7 @@
 | 07/04/2020 | 0.8 | <ul><li>Implementa custom pipeline;</li><li>Atualiza seção de arquitetura da wiki;</li><li>Atualiza página de queries</li></ul> | Bruno L. Carli |
 | 16/04/2020 | 0.9 | <ul><li>Implementa consulta de remoção de pontuações;</li><li>Atualiza página de queries</li></ul> | Bruno L. Carli |
 | 07/05/2020 | 0.10 | <ul><li>Disponibiliza Get Started ilustrado;</li></ul> | Bruno L. Carli |
+| 14/05/2020 | 0.11 | <ul><li>Disponibiliza estudo de caso: Analise de publicações do twitter;</li></ul> | Bruno L. Carli |
 
 <!-- ############################################################################# -->
 <!--                                  Rodapé                                       -->
