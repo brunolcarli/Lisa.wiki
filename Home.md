@@ -25,10 +25,9 @@
     + [Objetivos](https://github.com/brunolcarli/Lisa/wiki/Objetivos)
     + [Metodologia](https://github.com/brunolcarli/Lisa/wiki/Metodologia)
     + [Arquitetura do serviço](https://github.com/brunolcarli/Lisa/wiki/Arquitetura-do-servi%C3%A7o)
-    + [Modelos de dados]() `TO-DO`
+    + [Modelos de dados](https://github.com/brunolcarli/Lisa/wiki/Modelo-de-Dados)
     + [Tecnologias](https://github.com/brunolcarli/Lisa/wiki/Tecnologias)
 - **Requisições e endpoints de acesso**:
-    + [Descrição]() `TO-DO`
     + [Queries](https://github.com/brunolcarli/Lisa/wiki/Queries)
 - **Tutoriais**:
     + [Noob Guide - Get Started](https://github.com/brunolcarli/Lisa/wiki/Noob-Guide---Get-Started)
