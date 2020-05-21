@@ -34,6 +34,10 @@ O serializador utilizado para receber e entregar as requisições será o [Graph
 
 O processamento das requisições poderá operar sobre dados salvos no banco de dados ou simplesmente realizar um processamento de dados e retornar a resposta para o cliente. O processamento é, em sua essência, o processamento de texto que, no escopo deste projeto pode ser dividido em:
 
+![](https://i.ibb.co/52ky6Jw/Query-activity.png)
+
+![](https://i.ibb.co/YbSW937/Execution-sequence.png)
+
 - **Processamento de Linguagem Natural**:
     + Aplica os algoritmos de PLN sobre a entrada fornecida.
 
@@ -42,11 +46,11 @@ O processamento das requisições poderá operar sobre dados salvos no banco de 
 
 De uma forma geral, o sistema pode ser, simplificadamente, representado pelo diagrama de caso de uso abaixo:
 
-![Global Use Case](https://uploaddeimagens.com.br/images/002/453/220/full/Global_usecase.png?1572043966)
+![](https://i.ibb.co/NWXRMgv/global-Use-Case.png)
 
 Os endpoints disponibilizados pela API podem ser representados pelo diagrama de mapa mental a seguir:
 
-![Expected endpoints](https://uploaddeimagens.com.br/images/002/473/737/original/enpoints_mindmap.png?1572641141)
+![](https://i.ibb.co/Kw9dPcL/Endpoints.png)
 
 # Arquitetura de pipelines
 
