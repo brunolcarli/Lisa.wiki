@@ -79,10 +79,10 @@ O cronograma abaixo define as tarefas iterativamente como no modelo especificado
 |--------------------------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
 | Engenharia de Requisitos | o     | o     | o     |       | o     | o     | o     |       |       |       |
 | Prototipação             |       |       | o     |       |       | o     | o     | o     |       |       |
-| Validação                |       |       |       | o     |       |       |       | o     | x     |       |
-| Testes                   |       |       |       |       |       |       |       | o     | x     |       |
-| Refinamento do protótipo |       |       |       |       | o     | o     |       |       | x     |       |
-| Release                  |       |       |       |       |       |       |       |       |       |   x   |
+| Validação                |       |       |       | o     |       |       |       | o     | o     |       |
+| Testes                   |       |       |       |       |       |       |       | o     | o     |       |
+| Refinamento do protótipo |       |       |       |       | o     | o     |       |       | o     |       |
+| Release                  |       |       |       |       |       |       |       |       |       |   o   |
 
 
 **Legenda**:
