@@ -22,7 +22,7 @@
 <tr><td align="center" width="9999"><img src="https://i.ibb.co/BB2scsz/slide3.jpg" align="center" width="880" alt="Project icon">
 </td></tr>
 
-<tr><td><a href="https://lisa--brunolcarli.repl.co/graphql/">Playground</a> :point_right: : https://lisa--brunolcarli.repl.co/graphql/ </td></tr>
+<tr><td><a href="http://104.237.1.145:2154/graphql/">Playground</a> :point_right: : http://104.237.1.145:2154/graphql/ </td></tr>
 
 <tr><td align="center" width="9999"><img src="https://i.ibb.co/CbXwy7v/slide4.gif" align="center" width="880" alt="Project icon">
 </td></tr>
